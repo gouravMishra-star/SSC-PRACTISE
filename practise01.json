@@ -1,0 +1,641 @@
+{
+  "document": {
+    "file_name": "1798006107.pdf",
+    "series": "MATHS GRIND SERIES",
+    "type": "Class Notes",
+    "lecture": "LECTURE-4",
+    "brand": "MATHS MANIA",
+    "total_pages": 16,
+    "notes": [
+      "Q39 is missing in the source text/OCR.",
+      "Handwritten working, diagrams, and formulas are preserved as best-effort strings."
+    ]
+  },
+  "pages": [
+    {
+      "page": 1,
+      "questions": [
+        {
+          "number": "Q1",
+          "exam": "SSC CGL MAINS 2024",
+          "question_en": "The population of a place increased to 50,000 from 2016 to 2018 at the rate of 6% per annum, and continued the same trend for the next 3 years. If A is the population in 2016 and B is the population in 2020, both are approximated to the next possible integers, then the value of B - A is:",
+          "question_hi": "किसी स्थान की जनसंख्या 2016 से 2018 तक 6% वार्षिक की दर से बढ़कर 50,000 हो गई तथा अगले 3 वर्षों तक यही वृद्धि दर जारी रही। यदि A वर्ष 2016 की जनसंख्या है और B वर्ष 2020 की जनसंख्या है, दोनों को निकटतम संभव पूर्णांक में व्यक्त किया गया है, तो B - A का मान क्या होगा?",
+          "options": { "a": "11680", "b": "16270", "c": "13220", "d": "12850" },
+          "handwritten_solution": "2018: 50,000; 2016 (A): ~44500; 2020 (B): 50000 * (53/50)^2 = 56180; B - A = 11680"
+        },
+        {
+          "number": "Q2",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "A glass jar contains 6 white, 8 black, 4 red and 3 blue marbles. If a single marble is chosen at random from the jar, what is the probability that it is black or blue?",
+          "question_hi": "एक काँच के जार में 6 सफेद, 8 काले, 4 लाल और 3 नीले कंचे हैं। यदि जार में से एक कंचा यादृच्छिक रूप से चुना जाता है, तो उसके काला या नीला होने की प्रायिकता क्या है?",
+          "options": { "A": "8/21", "B": "11/21", "C": "5/21", "D": "1/7" },
+          "handwritten_solution": "(Black + Blue) / Total marbles = 11/21"
+        },
+        {
+          "number": "Q3",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "There are three taps of diameters 2 cm, 3 cm and 4 cm, respectively. The ratio of the water flowing through them is equal to the ratio of the squares of their diameters. The biggest tap can fill an empty tank alone in 81 minutes. If all the taps are opened simultaneously, then how long will the tank take (in minutes) to be filled?",
+          "question_hi": "क्रमशः 2 सेमी, 3 सेमी और 4 सेमी व्यास के तीन नल हैं। उनके माध्यम से प्रवाहित जल का अनुपात उनके व्यासों के वर्गों के अनुपात के बराबर है। सबसे बड़ा नल अकेले एक खाली टंकी को 81 मिनट में भर सकता है। यदि सभी नलों को एक साथ खोल दिया जाए, तो टंकी को भरने में कितना समय (मिनट में) लगेगा?",
+          "options": { "A": "34 20/29", "B": "60 20/29", "C": "54 20/29", "D": "44 20/29" },
+          "handwritten_solution": "Efficiency ratio 4:9:16; (16 * 81) / 29 = 1296 / 29 = 44 20/29"
+        }
+      ],
+      "formulas_and_notes": []
+    },
+    {
+      "page": 2,
+      "questions": [
+        {
+          "number": "Q4",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "A circle touches all four sides of a quadrilateral ABCD. If AB = 18 cm, BC = 21 cm and AD = 15 cm then what is the length of CD?",
+          "question_hi": "एक वृत्त चतुर्भुज ABCD की चारों भुजाओं को स्पर्श करता है। यदि AB = 18 सेमी, BC = 21 सेमी और AD = 15 सेमी है, तो CD की लंबाई क्या होगी?",
+          "options": { "A": "16 cm", "B": "14 cm", "C": "12 cm", "D": "18 cm" },
+          "handwritten_solution": "18 + CD = 21 + 15 => CD = 36 - 18 = 18"
+        },
+        {
+          "number": "Q5",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "Two ships are on the opposite sides of a lighthouse such that all three of them are collinear. The angles of depression of the two ships from the top of the lighthouse are 30° and 60°. If the ships are 230*sqrt(3) m apart, then find the height of the lighthouse (in m).",
+          "question_hi": "दो जहाज एक प्रकाश स्तंभ के विपरीत दिशाओं में इस प्रकार हैं कि तीनों एक सीधी रेखा में स्थित हैं। प्रकाश स्तंभ के शीर्ष से दोनों जहाजों के अवनमन कोण 30° और 60° हैं। यदि दोनों जहाजों के बीच की दूरी 230*sqrt(3) मीटर है, तो प्रकाश स्तंभ की ऊँचाई (मीटर में) ज्ञात कीजिए।",
+          "options": { "A": "175.4", "B": "165.2", "C": "172.5", "D": "180.5" },
+          "handwritten_solution": "690 / 4 = 172.5"
+        },
+        {
+          "number": "Q6",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "The ratio of the incomes of two employees is 7:4, and the ratio of their expenditures is 3:1. If each of them manages to save 4,800 per month, find the sum of their monthly incomes.",
+          "question_hi": "दो कर्मचारियों की आय का अनुपात 7:4 है, और उनके व्यय का अनुपात 3:1 है। यदि उनमें से प्रत्येक प्रति माह ₹4,800 की बचत करता है, तो उनकी मासिक आय का योग (₹ में) ज्ञात कीजिए।",
+          "options": { "A": "21120", "B": "20120", "C": "21150", "D": "18150" },
+          "handwritten_solution": "Continued on page 3 (960 * 22 = 21120)"
+        }
+      ],
+      "formulas_and_notes": [
+        "Volume of liquid flowing through a pipe per second = speed * pi * r^2",
+        "Tangential quadrilateral: a + c = b + d",
+        "Cyclic quadrilateral: opposite angles sum to 180°; intersecting diagonals: a * b = c * d",
+        "Brahmagupta area formula: sqrt((s-a)(s-b)(s-c)(s-d)), s = (a+b+c+d)/2"
+      ]
+    },
+    {
+      "page": 3,
+      "questions": [
+        {
+          "number": "Q7",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "A man buys a machine for ₹5,000. After one year, he sells it for ₹6,000. After two years, again he buys the same machine for ₹8,000 and sells it for ₹10,000. Find his overall profit percentage for both transactions.",
+          "question_hi": "एक आदमी ₹5,000 में एक मशीन खरीदता है। एक वर्ष बाद, वह उसे ₹6,000 में बेचता है। दो वर्ष बाद, वह फिर से उसी मशीन को ₹8,000 में खरीदता है और ₹10,000 में बेचता है। दोनों लेन-देन के लिए उसका कुल लाभ प्रतिशत ज्ञात कीजिए।",
+          "options": { "A": "20.23%", "B": "23.08%", "C": "18.75%", "D": "15.23%" },
+          "handwritten_solution": "CP = 13000, SP = 16000, Profit = 3000 => (3/13)*100 = 23.08%"
+        },
+        {
+          "number": "Q8",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "A man can row at 10 km/h in still water. When the river is running at a speed of 4.5 km/h, then it takes him 2 hours to row to a place and come back to the initial point. How far is the place (in km), rounded off to two decimal places?",
+          "question_hi": "एक व्यक्ति शांत जल में 10 किमी/घंटा की चाल से नाव चला सकता है। यदि नदी 4.5 किमी/घंटा की चाल से बह रही है, तो उसे एक स्थान तक जाने और प्रारंभिक बिंदु पर वापस आने में 2 घंटे का समय लगता है। वह स्थान कितनी दूरी (किमी में) पर स्थित है?",
+          "options": { "A": "5.50", "B": "8.98", "C": "7.98", "D": "6.25" },
+          "handwritten_solution": "7.98"
+        },
+        {
+          "number": "Q9",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "For what value of m will the system of equations 17x + my + 102 = 0 and 23x + 299y + 138 = 0 have infinitely many solutions?",
+          "question_hi": "m के किस मान के लिए समीकरणों 17x + my + 102 = 0 और 23x + 299y + 138 = 0 के निकाय के अनंत हल प्राप्त होंगे?",
+          "options": { "A": "221", "B": "223", "C": "220", "D": "219" },
+          "handwritten_solution": "17/23 = m/299 => m = 221"
+        }
+      ],
+      "formulas_and_notes": [
+        "Speed of boat = (downstream + upstream) / 2",
+        "Speed of river = (downstream - upstream) / 2"
+      ]
+    },
+    {
+      "page": 4,
+      "questions": [
+        {
+          "number": "Q10",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "For which of the following values of m will the system of equations 18x - 72y + 13 = 0 and 7x - my - 17 = 0 have no solution?",
+          "question_hi": "निम्नलिखित में से m के किस मान के लिए समीकरण निकाय 18x - 72y + 13 = 0 और 7x - my - 17 = 0 का कोई हल नहीं होगा?",
+          "options": { "A": "9", "B": "12", "C": "24", "D": "28" },
+          "handwritten_solution": "18/7 = -72/-m => m = 28 (parallel lines)"
+        },
+        {
+          "number": "Q11",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "A, B and C did certain investments and the ratio of their time periods is 3:2:7, respectively. The ratio of the profits of A, B and C is 4:3:14, respectively. What is the ratio of the investments of A, B and C?",
+          "question_hi": "A, B और C ने निश्चित निवेश किए तथा उनकी समयावधि का अनुपात क्रमशः 3:2:7 है। A, B और C के लाभ का अनुपात क्रमशः 4:3:14 है। A, B और C के निवेश का अनुपात क्या है?",
+          "options": { "A": "1:3:4", "B": "7:9:11", "C": "8:9:12", "D": "2:3:11" },
+          "handwritten_solution": "8:9:12"
+        },
+        {
+          "number": "Q12",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "The product of two numbers is 1500 and their HCF is 10. The number of such possible pairs is:",
+          "question_hi": "दो संख्याओं का गुणनफल 1500 है और उनका महत्तम समापवर्तक (HCF) 10 है। ऐसे संभावित युग्मों की संख्या कितनी है?",
+          "options": { "A": "1", "B": "3", "C": "4", "D": "2" },
+          "handwritten_solution": "xy = 15 => co-prime pairs (1,15), (3,5) => 2"
+        }
+      ],
+      "formulas_and_notes": [
+        "Linear equations conditions: unique solution (a1/a2 != b1/b2), infinitely many (a1/a2 = b1/b2 = c1/c2), no solution (a1/a2 = b1/b2 != c1/c2)"
+      ]
+    },
+    {
+      "page": 5,
+      "questions": [
+        {
+          "number": "Q13",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "A rectangular park is 120 m long and 104 m wide. A 1-m-wide path runs along the boundary of the park, remaining completely inside the park area. Thus, the outside edges of the path run along the boundary wall of the park. The inside edges of the path are marked with a white line of negligible thickness. If it costs 2.50 to mark each metre with the white line, then how much would it cost to fully mark the inside edges of the path?",
+          "question_hi": "एक आयताकार पार्क 120 मीटर लंबा और 104 मीटर चौड़ा है। पार्क की सीमा के साथ-साथ 1 मीटर चौड़ा एक रास्ता पार्क के क्षेत्र के भीतर पूरी तरह से बना हुआ है। ... रास्ते के भीतरी किनारों को चिह्नित करने में कितनी लागत आएगी?",
+          "options": { "A": "1090", "B": "1080", "C": "1120", "D": "1100" },
+          "handwritten_solution": "Inner dimensions 118 x 102; perimeter = 440; 440 * 2.5 = 1100"
+        },
+        {
+          "number": "Q14",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "Find the average of the cubes of the first five natural numbers.",
+          "question_hi": "प्रथम पाँच प्राकृतिक संख्याओं के घनों का औसत ज्ञात कीजिए।",
+          "options": { "A": "35", "B": "40", "C": "45", "D": "50" },
+          "handwritten_solution": "((5*6)/2)^2 / 5 = 225 / 5 = 45"
+        },
+        {
+          "number": "Q15",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "If interest is compounded half-yearly, then find the compound interest on ₹8,000 at the rate of 20% per annum for 1 year.",
+          "question_hi": "यदि ब्याज अर्धवार्षिक रूप से चक्रवृद्धि होता है, तो ₹8,000 की राशि पर 20% वार्षिक ब्याज दर से 1 वर्ष का चक्रवृद्धि ब्याज ज्ञात कीजिए।",
+          "options": { "A": "Rs. 1675", "B": "Rs. 1690", "C": "Rs. 1685", "D": "Rs. 1680" },
+          "handwritten_solution": "10% half-yearly on 8000 => 800 + 800 + 80 = 1680"
+        }
+      ],
+      "formulas_and_notes": [
+        "Sum of first n natural numbers = n(n+1)/2",
+        "Sum of squares = n(n+1)(2n+1)/6",
+        "Sum of cubes = [n(n+1)/2]^2"
+      ]
+    },
+    {
+      "page": 6,
+      "questions": [
+        {
+          "number": "Q16",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "A, B, C are three points such that AB = 2 cm (OCR; Hindi says 9 cm), BC = 11 cm and AC = 20 cm. The number of circles passing through points A, B, C is:",
+          "question_hi": "A, B, C तीन बिंदु इस प्रकार हैं कि AB = 9 सेमी, BC = 11 सेमी और AC = 20 सेमी है। बिंदु A, B और C से गुजरने वाले वृत्तों की संख्या क्या है?",
+          "options": { "A": "2", "B": "0", "C": "1", "D": "3" },
+          "handwritten_solution": "Collinear points => 0 circles"
+        },
+        {
+          "number": "Q17",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "What is the volume of the largest sphere that can be carved out of a wooden cube of side 21 cm? (pi = 22/7)",
+          "question_hi": "21 सेमी भुजा वाले लकड़ी के घन से काटकर बनाया जा सकने वाला सबसे बड़ा गोला का आयतन कितना होगा?",
+          "options": { "A": "3851 cm^3", "B": "6858 cm^3", "C": "4851 cm^3", "D": "5821 cm^3" },
+          "handwritten_solution": "r = 21/2 => (4/3)*(22/7)*(21/2)^3 = 4851"
+        },
+        {
+          "number": "Q18",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "Find the mode for the given distribution (rounded off to two decimal places).",
+          "question_hi": "दिए गए बंटन के लिए बहुलक ज्ञात कीजिए (दो दशमलव स्थानों तक पूर्णांकित कीजिए)।",
+          "table": {
+            "class_intervals": ["5-10", "10-15", "15-20", "20-25", "25-30", "30-35"],
+            "frequencies": [8, 7, 6, 9, 11, 10]
+          },
+          "options": { "A": "35.25", "B": "40.25", "C": "30.33", "D": "28.33" },
+          "handwritten_solution": "Mode = l + ((f1 - f0)/(2*f1 - f0 - f2)) * h"
+        },
+        {
+          "number": "Q19",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "40 litres of milk are kept in a container. 4 litres of milk were removed from this container and replaced with water. This procedure was performed two more times. How much milk does the container now hold?",
+          "question_hi": "एक बर्तन में 40 लीटर दूध रखा गया है। इस बर्तन से 4 लीटर दूध निकाल लिया गया और उतनी ही मात्रा में पानी मिला दिया गया। यह प्रक्रिया दो बार और दोहराई गई। अब बर्तन में कितना दूध बचा है?",
+          "options": { "A": "30 L", "B": "34.23 L", "C": "29.16 L", "D": "32" },
+          "handwritten_solution": "40 * (9/10)^3 = 29.16 L"
+        }
+      ],
+      "formulas_and_notes": [
+        "Circles through points: 1 point = infinite, 2 points = infinite, 3 non-collinear = 1, 3 collinear = 0"
+      ]
+    },
+    {
+      "page": 7,
+      "questions": [
+        {
+          "number": "Q20",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "The median of the following data will be: 32, 25, 33, 27, 35, 29 and 30",
+          "question_hi": "निम्नलिखित संख्याओं की माध्यिका ज्ञात कीजिए। 32, 25, 33, 27, 35, 29 और 30",
+          "options": { "A": "32", "B": "27", "C": "30", "D": "29" },
+          "handwritten_solution": "Sorted: 25, 27, 29, 30, 32, 33, 35 => 30"
+        },
+        {
+          "number": "Q21",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "The cost of 3 kg of rice is 180. The cost of 8 kg of rice is equal to that of 5 kg of pulses. The cost of 15 kg of pulses is equal to that of 2 kg of tea. The cost of 3 kg of tea is equal to that of 6 kg of walnuts. What is the cost of 10 kg of walnuts?",
+          "question_hi": "3 किलोग्राम चावल का मूल्य ₹180 है। 8 किलोग्राम चावल का मूल्य 5 किलोग्राम दाल के मूल्य के बराबर है। 15 किलोग्राम दाल का मूल्य 2 किलोग्राम चाय के मूल्य के बराबर है। 3 किलोग्राम चाय का मूल्य 6 किलोग्राम अखरोट के मूल्य के बराबर है। 10 किलोग्राम अखरोट का मूल्य क्या होगा?",
+          "options": { "A": "2400", "B": "3200", "C": "2800", "D": "3600" },
+          "handwritten_solution": "3600"
+        },
+        {
+          "number": "Q22",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "If the external angle of a regular polygon is 18°, then the number of diagonals in this polygon is:",
+          "question_hi": "यदि एक सम बहुभुज का बाह्य कोण 18° है, तो इस बहुभुज में विकर्णों की संख्या कितनी होगी?",
+          "options": { "A": "180", "B": "150", "C": "170", "D": "140" },
+          "handwritten_solution": "n = 360/18 = 20; diagonals = 20*17/2 = 170"
+        },
+        {
+          "number": "Q23",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "Find the number of diagonals of a regular polygon whose interior angles sum to 2700°.",
+          "question_hi": "एक सम बहुभुज के विकर्णों की संख्या ज्ञात कीजिए, जिसके अंतः कोणों का योग 2700° है।",
+          "options": { "A": "127", "B": "121", "C": "119", "D": "117" },
+          "handwritten_solution": "(n-2)*180 = 2700 => n = 17; diagonals = 17*14/2 = 119"
+        },
+        {
+          "number": "Q24",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "If one of the interior angles of a regular polygon is 15/16 times one of the interior angles of a regular decagon, then find the number of diagonals of the polygon.",
+          "question_hi": "यदि किसी सम बहुभुज का एक अंतः कोण, एक सम दशभुज के एक अंतः कोण का 15/16 गुना है, तो उस बहुभुज के विकर्णों की संख्या ज्ञात कीजिए।",
+          "options": { "A": "20", "B": "14", "C": "2", "D": "35" },
+          "handwritten_solution": "Interior = 135°, exterior = 45°, n = 8 => 8*5/2 = 20"
+        }
+      ],
+      "formulas_and_notes": []
+    },
+    {
+      "page": 8,
+      "questions": [
+        {
+          "number": "Q25",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "What is the total surface area of a pyramid whose base is a square with a side of 8 cm and the height of the pyramid is 3 cm?",
+          "question_hi": "एक पिरामिड का संपूर्ण पृष्ठीय क्षेत्रफल क्या है, जिसका आधार 8 सेमी भुजा वाला एक वर्ग है और पिरामिड की ऊँचाई 3 सेमी है?",
+          "options": { "A": "169 cm^2", "B": "121 cm^2", "C": "144 cm^2", "D": "184 cm^2" },
+          "handwritten_solution": "Base area + 1/2 * perimeter * slant height = 64 + 80 = 144 cm^2"
+        },
+        {
+          "number": "Q26",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "Find the value of sqrt(20 - sqrt(20 - sqrt(20 - ...))).",
+          "question_hi": "दिए गए व्यंजक का मान ज्ञात कीजिए: sqrt(20 - sqrt(20 - sqrt(20 - ...)))",
+          "options": { "A": "4", "B": "6", "C": "5", "D": "2" },
+          "handwritten_solution": "Surd ladder examples noted"
+        },
+        {
+          "number": "Q27",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "A boat travels 35 km downstream in 2 hours and the same distance upstream in 7 hours. Find the speed (in km/h) of the boat in still water.",
+          "question_hi": "एक नाव धारा के अनुकूल 35 किमी की दूरी 2 घंटे में तथा धारा के प्रतिकूल समान दूरी 7 घंटे में तय करती है। शांत जल में नाव की चाल (किमी/घंटा) ज्ञात कीजिए।",
+          "options": { "A": "11.25", "B": "28.75", "C": "18.25", "D": "10.55" },
+          "handwritten_solution": "d = 17.5, u = 5 => boat speed = 11.25"
+        },
+        {
+          "number": "Q28",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "ABCD is a cyclic quadrilateral and BC is a diameter of the related circle on which A and D also lie. Angle BCA = 19° and angle CAD = 32°. What is the measure of ACD?",
+          "question_hi": "ABCD एक चक्रीय चतुर्भुज है और BC संबंधित वृत्त का व्यास है, जिस पर A और D भी स्थित हैं। ∠BCA = 19° और ∠CAD = 32° है। ∠ACD का मान ज्ञात कीजिए।",
+          "options": { "A": "41°", "B": "38°", "C": "40°", "D": "39°" },
+          "handwritten_solution": "Diagram annotations show 39°"
+        }
+      ],
+      "formulas_and_notes": [
+        "Regular n-gon: interior + exterior = 180°; sum interior = (n-2)*180°; exterior = 360°/n; diagonals = n(n-3)/2"
+      ]
+    },
+    {
+      "page": 9,
+      "questions": [
+        {
+          "number": "Q29",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "A speaks the truth 5 out of 7 times and B speaks the truth 8 out of 9 times. What is the probability that they contradict each other in stating the same fact?",
+          "question_hi": "A, 7 में से 5 बार सच बोलता है और B, 9 में से 8 बार सच बोलता है। इसकी क्या प्रायिकता होगी कि एक ही तथ्य के बारे में बताते समय वे एक-दूसरे का खंडन करेंगे?",
+          "options": { "A": "1/7", "B": "1/9", "C": "1/4", "D": "1/3" },
+          "handwritten_solution": "(5/7)*(1/9) + (2/7)*(8/9) = 21/63 = 1/3"
+        },
+        {
+          "number": "Q30",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "The average weight of three men increased by 4 kg when one of them, whose weight is 100 kg, was replaced by another man. What is the weight of the new man?",
+          "question_hi": "तीन व्यक्तियों के औसत वजन में 4 किग्रा की वृद्धि होती है, जब उनमें से एक व्यक्ति, जिसका वजन 100 किग्रा है, को दूसरे व्यक्ति द्वारा प्रतिस्थापित किया जाता है। नए व्यक्ति का वजन क्या है?",
+          "options": { "A": "107 kg", "B": "103 kg", "C": "104 kg", "D": "112 kg" },
+          "handwritten_solution": "100 + 4*3 = 112 kg"
+        },
+        {
+          "number": "Q31",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "Find the standard deviation of the following data (rounded off to two decimal places): 5, 3, 4, 7",
+          "question_hi": "निम्नलिखित आँकड़ों का मानक विचलन ज्ञात कीजिए: 5, 3, 4, 7",
+          "options": { "A": "1.48", "B": "3.21", "C": "4.12", "D": "2.45" },
+          "handwritten_solution": "variance = 19/4 = 4.75; SD = 1.48 (note: sqrt(4.75) ≈ 2.18 in OCR)"
+        }
+      ],
+      "formulas_and_notes": [
+        "SD = sqrt(sum((mu - x_i)^2) / N)",
+        "Variance = sum((x_i - mu)^2) / N",
+        "Coefficient of variation = (SD / Mean) * 100"
+      ]
+    },
+    {
+      "page": 10,
+      "questions": [
+        {
+          "number": "Q32",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "The average of 20 numbers is 32. If two numbers are 29 and 31, then what is the average of the remaining numbers (correct up to two decimal places)?",
+          "question_hi": "20 संख्याओं का औसत 32 है। यदि दो संख्याएँ 29 और 31 हैं, तो शेष संख्याओं का औसत क्या है?",
+          "options": { "A": "31.24", "B": "30.22", "C": "34.44", "D": "32.22" },
+          "handwritten_solution": "32 + 4/18"
+        },
+        {
+          "number": "Q33",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "Find the exact value of cos 120°.",
+          "question_hi": "cos 120° का सटीक मान ज्ञात कीजिए।",
+          "options": { "A": "-0.5", "B": "0", "C": "1", "D": "0.5" },
+          "handwritten_solution": "2nd quadrant => negative"
+        },
+        {
+          "number": "Q34",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "The difference between the lengths of two parallel sides of a trapezium is 12 cm. The perpendicular distance between these two parallel sides is 60. If the area of the trapezium is 1380 cm^3 (OCR), then find the length (in cm) of each parallel side.",
+          "question_hi": "एक समलंब की दो समानांतर भुजाओं की लंबाई में अंतर 12 सेमी है। ... यदि समलंब का क्षेत्रफल 1380 है, तो प्रत्येक समानांतर भुजा की लंबाई ज्ञात कीजिए।",
+          "options": { "A": "31, 19", "B": "24, 12", "C": "27, 15", "D": "29, 17" },
+          "handwritten_solution": "a + b = 46, a - b = 12 => 29, 17"
+        },
+        {
+          "number": "Q35",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "What is the perimeter of the square inscribed in a circle of radius 5 cm?",
+          "question_hi": "5 सेमी त्रिज्या वाले एक वृत्त के अंदर बने वर्ग का परिमाप क्या है?",
+          "options": { "A": "20*sqrt(2) cm", "B": "10*sqrt(2) cm", "C": "30*sqrt(2) cm", "D": "40*sqrt(2) cm" },
+          "handwritten_solution": "20*sqrt(2) cm"
+        },
+        {
+          "number": "Q36",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "Reshma travels 45 km at 15 km/h by cycle, 80 km at 40 km/h by car and the remaining 6 km by foot at 2 km/h. Find her average speed for the whole journey (rounded off to 2 decimal places).",
+          "question_hi": "रेशमा साइकिल से 15 km/h की चाल से 45 km, कार से 40 km/h की चाल से 80 km और शेष 6 km पैदल 2 km/h की चाल से तय करती है। पूरी यात्रा के लिए उसकी औसत चाल ज्ञात कीजिए।",
+          "options": { "A": "15.25 km/h", "B": "16.38 km/h", "C": "18.36 km/h", "D": "43.50 km/h" },
+          "handwritten_solution": "131 / (3 + 2 + 3) = 131 / 8 = 16.38 km/hr"
+        }
+      ],
+      "formulas_and_notes": []
+    },
+    {
+      "page": 11,
+      "questions": [
+        {
+          "number": "Q37",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "The base of a pyramid is an equilateral triangle whose each side is 8 cm. Each slant edge is 24 cm. What is the total surface area (in cm^2) of the pyramid?",
+          "question_hi": "एक पिरामिड का आधार एक समबाहु त्रिभुज है, जिसकी प्रत्येक भुजा 8 सेमी है। इसकी प्रत्येक तिर्यक भुजा 24 सेमी है। पिरामिड का कुल पृष्ठीय क्षेत्रफल (सेमी^2 में) कितना है?",
+          "options": {
+            "A": "24*sqrt(3) + 36*sqrt(35)",
+            "B": "16*sqrt(3) + 48*sqrt(35)",
+            "C": "24*sqrt(3) + 24*sqrt(35)",
+            "D": "12*sqrt(3) + 24*sqrt(35)"
+          },
+          "handwritten_solution": "16*sqrt(3) + 48*sqrt(35)"
+        },
+        {
+          "number": "Q38",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "The probabilities that three students A, B and C solve a problem are 3/7, 5/9 and 1/5, respectively. What is the probability that the problem is solved?",
+          "question_hi": "तीन छात्रों A, B और C द्वारा एक समस्या को हल करने की प्रायिकताएँ क्रमशः 3/7, 5/9 और 1/5 हैं। समस्या के हल होने की प्रायिकता क्या है?",
+          "options": { "A": "64/315", "B": "32/315", "C": "155/315", "D": "251/315" },
+          "handwritten_solution": "1 - (4/7)*(4/9)*(4/5) = 251/315"
+        }
+      ],
+      "formulas_and_notes": [
+        "Average speed formulas for 2/3 equal distances and equal times",
+        "Equilateral triangle pyramid & tetrahedron formulas"
+      ]
+    },
+    {
+      "page": 12,
+      "questions": [
+        {
+          "number": "Q40",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "The mean of a sample data is 60 and the median is 48. Find the mode of this distribution.",
+          "question_hi": "एक नमूना आँकड़ों का माध्य 60 और माध्यिका 48 है। इस बंटन का बहुलक ज्ञात कीजिए।",
+          "options": { "A": "36", "B": "18", "C": "24", "D": "48" },
+          "handwritten_solution": "Mode = 3*median - 2*mean = 144 - 120 = 24"
+        },
+        {
+          "number": "Q41",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "Simplify the nested radical expression (OCR noisy).",
+          "question_hi": "निम्नलिखित व्यंजक को सरल (हल) कीजिए।",
+          "options": { "A": "7/18", "B": "1/9", "C": "2/9", "D": "5/18" },
+          "handwritten_solution": "4/18 = 2/9"
+        },
+        {
+          "number": "Q42",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "A dishonest trader marks up his goods by 50% and then allows a discount of 20% on its marked price. Additionally, he uses a faulty scale which measures 900 gm for 1 kg. What will be his net profit percentage (rounded off to the nearest integer)?",
+          "question_hi": "एक बेईमान व्यापारी अपने माल पर 50% अधिक मूल्य अंकित करता है और फिर उसके अंकित मूल्य पर 20% की छूट देता है। ... उसका शुद्ध लाभ प्रतिशत क्या होगा?",
+          "options": { "A": "33", "B": "36", "C": "27", "D": "24" },
+          "handwritten_solution": "(1/3)*100% = 33.33%"
+        }
+      ],
+      "formulas_and_notes": [
+        "Empirical formula: Mode = 3*Median - 2*Mean"
+      ]
+    },
+    {
+      "page": 13,
+      "questions": [
+        {
+          "number": "Q43",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "A, B and C invested capitals in the ratio 3:4:8. At the end of the business period, they received profits in the ratio 2:3:5. What is the ratio of their time invested?",
+          "question_hi": "A, B और C ने 3:4:8 के अनुपात में पूँजी निवेश की। व्यापार अवधि के अंत में, उन्हें 2:3:5 के अनुपात में लाभ प्राप्त हुआ। उनके निवेश की समयावधि का अनुपात क्या है?",
+          "options": { "A": "16:18:15", "B": "13:18:15", "C": "16:21:18", "D": "15:15:15" },
+          "handwritten_solution": "16:18:15"
+        },
+        {
+          "number": "Q44",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "The numbers of coins of 25 paise, 50 paise, ₹2 and ₹5 are in the ratio 5:4:3:1, respectively. If the total amount of coins is 285, then what will be the difference between the number of 25 paise and ₹5 coins?",
+          "question_hi": "25 पैसे, 50 पैसे, ₹2 और ₹5 के सिक्कों की संख्याओं का अनुपात क्रमशः 5:4:3:1 है। यदि सिक्कों की कुल राशि ₹285 है, तो 25 पैसे और ₹5 के सिक्कों के बीच कितना अंतर होगा?",
+          "options": { "A": "60", "B": "30", "C": "80", "D": "40" },
+          "handwritten_solution": "14.25x = 285 => 4x = 80"
+        },
+        {
+          "number": "Q45",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "If the HCF of x and y is 15, then the HCF of 36x^2 - 81y^2 and 81x^2 - 9y^2 will be divisible by?",
+          "question_hi": "यदि x और y का महत्तम समापवर्तक (HCF) 15 है, तो 36x^2 - 81y^2 और 81x^2 - 9y^2 का HCF किससे विभाज्य होगा?",
+          "options": { "A": "135", "B": "120", "C": "90", "D": "180" },
+          "handwritten_solution": "9 * 15^2 = 2025"
+        },
+        {
+          "number": "Q46",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "How many kilograms of rice costing ₹60 per kg must be mixed with 24 kg of rice costing ₹42 per kg so that there may be a gain of 12% by selling the mixture at ₹56 per kg?",
+          "question_hi": "₹60 प्रति किग्रा की लागत वाले कितने किलोग्राम चावल को ₹42 प्रति किग्रा की लागत वाले 24 किग्रा चावल के साथ मिलाया जाना चाहिए, ताकि ₹56 प्रति किग्रा बेचने पर 12% का लाभ हो?",
+          "options": { "A": "22 kg", "B": "20 kg", "C": "19.2 kg", "D": "21.2 kg" },
+          "handwritten_solution": "(24/5)*4 = 19.2"
+        },
+        {
+          "number": "Q47",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "If 2^x + 3^y = 17 and 2^(x+3) - 3^(y+1) = 5 (OCR noisy), then:",
+          "question_hi": "यदि 2^x + 3^y = 17 और 2^(x+3) - 3^(y+1) = 5, तो:",
+          "options": { "A": "x=1, y=3", "B": "x=3, y=3", "C": "x=3, y=2", "D": "x=1, y=2" },
+          "handwritten_solution": null
+        }
+      ],
+      "formulas_and_notes": []
+    },
+    {
+      "page": 14,
+      "questions": [
+        {
+          "number": "Q48",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "Find the coordinates of the points where the graph 57x - 19y = 399 cuts the coordinate axes.",
+          "question_hi": "उन बिंदुओं के निर्देशांक ज्ञात कीजिए जहाँ रेखा 57x - 19y = 399 निर्देशांक अक्षों को काटती है।",
+          "options": {
+            "A": "x-axis at (-7, 0) and y-axis at (0, -21)",
+            "B": "x-axis at (-7, 0) and y-axis at (0, 21)",
+            "C": "x-axis at (7, 0) and y-axis at (0, -21)",
+            "D": "x-axis at (7, 0) and y-axis at (0, 21)"
+          },
+          "handwritten_solution": "Intercept formula noted"
+        },
+        {
+          "number": "Q49",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "Rajnish borrowed ₹1,500 from a bank and repaid the entire amount with interest in two equal annual instalments at 40% per annum compounded annually. What was the value of each instalment?",
+          "question_hi": "रजनीश ने एक बैंक से ₹1,500 उधार लिए और ब्याज सहित पूरी राशि 40% वार्षिक चक्रवृद्धि ब्याज पर दो समान वार्षिक किस्तों में चुकाई। प्रत्येक किस्त का मूल्य क्या था?",
+          "options": { "A": "1125", "B": "1470", "C": "1225", "D": "1350" },
+          "handwritten_solution": "49 * 25 = 1225"
+        },
+        {
+          "number": "Q50",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "What is the mode of the given data? 5, 7, 9, 7, 3, 7, 5, 7, 8, 6, 7",
+          "question_hi": "दिए गए आँकड़ों का बहुलक ज्ञात कीजिए। 5, 7, 9, 7, 3, 7, 5, 7, 8, 6, 7",
+          "options": { "A": "7", "B": "6", "C": "5", "D": "3" },
+          "handwritten_solution": "7"
+        },
+        {
+          "number": "Q51",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "A prism and a pyramid have the same base and the same height. Find the ratio of the volumes of the prism and the pyramid.",
+          "question_hi": "एक प्रिज्म और एक पिरामिड का आधार और ऊँचाई समान हैं। प्रिज्म और पिरामिड के आयतनों का अनुपात ज्ञात कीजिए।",
+          "options": { "A": "2:3", "B": "3:1", "C": "1:3", "D": "3:2" },
+          "handwritten_solution": "1 : 1/3 = 3:1"
+        },
+        {
+          "number": "Q52",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "The median of a set of 11 distinct observations is 73.2. If each of the largest five observations of the set is increased by 3, then the median of the new set:",
+          "question_hi": "11 भिन्न प्रेक्षणों के एक समुच्चय की माध्यिका 73.2 है। यदि सबसे बड़े पाँच प्रेक्षणों में से प्रत्येक में 3 की वृद्धि की जाती है, तो नए समुच्चय की माध्यिका:",
+          "options": {
+            "A": "Is 3 times that of the original set",
+            "B": "Is increased by 3",
+            "C": "Remains the same as that of the original set",
+            "D": "Is decreased by 3"
+          },
+          "handwritten_solution": null
+        }
+      ],
+      "formulas_and_notes": []
+    },
+    {
+      "page": 15,
+      "questions": [
+        {
+          "number": "Q53",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "The angle of elevation of the top of a tower from the top of a building whose height is 680 m is 45° and from the foot of the same building is 60°. What is the height (in m) of the tower?",
+          "question_hi": "680 मीटर ऊँची इमारत के शीर्ष से टावर के शीर्ष का उन्नयन कोण 45° तथा आधार से 60° है। टावर की ऊँचाई क्या है?",
+          "options": {
+            "A": "340*(3 + sqrt(3))",
+            "B": "310*(3 - sqrt(3))",
+            "C": "310*(3 + sqrt(3))",
+            "D": "340*(3 - sqrt(3))"
+          },
+          "handwritten_solution": "340*(3 + sqrt(3))"
+        },
+        {
+          "number": "Q54",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "What is the value of (sin theta + cosec theta)^2 + (cos theta + sec theta)^2?",
+          "question_hi": "(sin theta + cosec theta)^2 + (cos theta + sec theta)^2 का मान क्या है?",
+          "options": {
+            "A": "5 + tan^2(theta) + cot^2(theta)",
+            "B": "7 + tan^2(theta) - cot^2(theta)",
+            "C": "7 + tan^2(theta) + cot^2(theta)",
+            "D": "5 + tan^2(theta) - cot^2(theta)"
+          },
+          "handwritten_solution": "7 + cot^2(theta) + tan^2(theta)"
+        },
+        {
+          "number": "Q55",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "PQRS is a cyclic quadrilateral. If angle P is three times angle R and angle S is four times angle Q, then the sum of angle S + angle R will be:",
+          "question_hi": "PQRS एक चक्रीय चतुर्भुज है। यदि ∠P, ∠R का तीन गुना और ∠S, ∠Q का चार गुना है, तो ∠S + ∠R का योग क्या होगा?",
+          "options": { "A": "169°", "B": "171°", "C": "187°", "D": "189°" },
+          "handwritten_solution": "R = 45°, S = 144° => S + R = 189°"
+        },
+        {
+          "number": "Q56",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "Which of the following numbers is divisible by 11?",
+          "question_hi": "निम्नलिखित में से कौन-सी संख्या 11 से विभाज्य है?",
+          "options": { "A": "5214341", "B": "5648741", "C": "6598321", "D": "2378965" },
+          "handwritten_solution": "5214341: (5+1+3+1) - (2+4+4) = 0"
+        },
+        {
+          "number": "Q57",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "If the four-digit number 463y is divisible by 7, then what is the value of y?",
+          "question_hi": "यदि चार अंकों की संख्या 463y, 7 से विभाज्य है, तो y का मान क्या होगा?",
+          "options": { "A": "4", "B": "6", "C": "3", "D": "5" },
+          "handwritten_solution": "4620 = 7*660 => 10 + y = 14 => y = 4"
+        }
+      ],
+      "formulas_and_notes": [
+        "Numbers of the form xyzxyz are divisible by 7, 11, 13, and 1001"
+      ]
+    },
+    {
+      "page": 16,
+      "questions": [
+        {
+          "number": "Q58",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "The number 3798125P369 is divisible by 7. What is the value of the digit P?",
+          "question_hi": "संख्या 3798125P369, 7 से विभाज्य है। अंक P का मान क्या है।",
+          "options": { "1": "1", "2": "6", "3": "7", "4": "9" },
+          "handwritten_solution": "Alternate grouping working shown"
+        },
+        {
+          "number": "Q59",
+          "exam": "SSC CGL MAINS 2022",
+          "question_en": "A person can hit a target 5 times out of 8 shots. If he fires 10 shots, what is the probability that he will hit the target exactly twice?",
+          "question_hi": "एक व्यक्ति 8 शॉट में से 5 बार निशाना लगा सकता है। यदि वह 10 शॉट फायर करता है, तो इसकी क्या प्रायिकता होगी कि वह ठीक दो बार निशाना लगाएगा?",
+          "options": {
+            "A": "(1135 * 3^8) / 8^10",
+            "B": "(1165 * 3^8) / 8^10",
+            "C": "(1175 * 3^8) / 8^10",
+            "D": "(1125 * 3^8) / 8^10"
+          },
+          "handwritten_solution": "10C2 * (5/8)^2 * (3/8)^8 = (1125 * 3^8) / 8^10"
+        }
+      ],
+      "formulas_and_notes": [
+        "Binomial distribution: P(x) = nCx * p^x * q^(n-x)"
+      ]
+    }
+  ]
+}
