@@ -4,7 +4,22 @@ export type OptionKey = "A" | "B" | "C" | "D";
 
 export type MarkingScheme = "standard" | "ssc";
 
-export type QuizSetId = "practise01" | "practise02" | "combined";
+export type QuizSetId =
+  | "practise01"
+  | "practise02"
+  | "practise03"
+  | "practise04"
+  | "practise05"
+  | "combined";
+
+export const QUIZ_SET_IDS: QuizSetId[] = [
+  "practise05",
+  "practise04",
+  "practise03",
+  "practise01",
+  "practise02",
+  "combined",
+];
 
 export type Topic =
   | "Arithmetic"
@@ -19,6 +34,14 @@ export type Topic =
 export interface QuestionTable {
   class_intervals: string[];
   frequencies: number[];
+  note?: string;
+  total_frequency?: number;
+}
+
+export interface QuestionDiagram {
+  questionRef: string;
+  description: string;
+  svg: string;
 }
 
 export interface QuizSetOption {
@@ -64,6 +87,7 @@ export interface PublicQuestion {
   question_en: string;
   question_hi: string;
   table?: QuestionTable;
+  diagrams?: QuestionDiagram[];
   options: Record<OptionKey, string>;
   topic: Topic;
   subTopic?: string;

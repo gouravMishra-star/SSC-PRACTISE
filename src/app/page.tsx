@@ -1,20 +1,13 @@
 import { PracticeApp } from "@/components/PracticeApp";
 import { getPublicQuiz } from "@/lib/questionBank";
+import { QUIZ_SET_IDS, type QuizResponse, type QuizSetId } from "@/lib/types";
 
 export const dynamic = "force-dynamic";
 
 export default function HomePage() {
-  const practise01 = getPublicQuiz("practise01");
-  const practise02 = getPublicQuiz("practise02");
-  const combinedMeta = getPublicQuiz("combined").meta;
+  const initialQuizzes = Object.fromEntries(
+    QUIZ_SET_IDS.map((setId) => [setId, getPublicQuiz(setId)])
+  ) as Record<QuizSetId, QuizResponse>;
 
-  return (
-    <PracticeApp
-      initialQuizzes={{
-        practise01,
-        practise02,
-      }}
-      combinedMeta={combinedMeta}
-    />
-  );
+  return <PracticeApp initialQuizzes={initialQuizzes} />;
 }

@@ -35,6 +35,7 @@ export function formatMathText(input: string): string {
   let s = input;
 
   // Replace common symbols & keywords
+  s = s.replace(/\bcuberoot\(/g, "∛(");
   s = s.replace(/\bsqrt\(/g, "√(");
   s = s.replace(/\bpi\b/g, "π");
   s = s.replace(/\btheta\b/g, "θ");

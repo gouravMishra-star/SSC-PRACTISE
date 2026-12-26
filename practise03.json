@@ -1,0 +1,394 @@
+{
+  "document": {
+    "file_name": "1798019709.pdf",
+    "series": "MATHS GRIND SERIES",
+    "type": "Class Notes",
+    "lecture": "LECTURE-3",
+    "brand": "MATHS MANIA",
+    "total_pages": 8,
+    "notes": [
+      "Full best-effort conversion preserving English questions, Hindi questions, options, exam tags, formulas, and handwritten annotations without skipping items.",
+      "Handwritten OCR contains minor scan/symbol artifacts (such as '8' vs '3', '20' vs '36' in card counts, and missing/truncated option labels on Q9 and Q17)."
+    ]
+  },
+  "pages": [
+    {
+      "page": 1,
+      "source": 17,
+      "questions": [
+        {
+          "number": "Q1",
+          "exam": "SSC CGL MAINS 2023",
+          "question_en": "Vipin travels one-third of the distance of a journey at a speed of 30 km/h and the remaining distance at a speed of 40 km/h. If he took a total of 12 hours to complete the journey, what was the total distance (in km) of the journey?",
+          "question_hi": "विपिन किसी यात्रा की एक-तिहाई दूरी 30 km/h की चाल से और शेष दूरी 40 km/h की चाल से तय करता है। यदि उसे पूरी यात्रा करने में कुल 12 घंटे लगे, तो यात्रा की कुल दूरी (km में) कितनी थी?",
+          "options": {
+            "A": "432",
+            "B": "445",
+            "C": "450",
+            "D": "412"
+          },
+          "handwritten_solution": "d -> 3x; x/30 + 2x/40 = 12 => 3x = 144 * 3 = 432"
+        },
+        {
+          "number": "Q2",
+          "exam": "SSC CGL MAINS 2023",
+          "question_en": "A and B can complete a job together in 12.5 days; B and C can complete the same job together in 18.75 days, while C and A can complete the same job together in 15 days. In how many days will A, B and C together be able to complete the same job alongside D, who is only 40% efficient as C.",
+          "question_hi": "A और B मिलकर एक कार्य को 12.5 दिनों में पूरा कर सकते हैं। B और C मिलकर उसी कार्य को 18.75 दिनों में पूरा कर सकते हैं, जबकि C और A मिलकर उसी कार्य को 15 दिनों में पूरा कर सकते हैं। D के साथ मिलकर A, B और C उसी कार्य को कितने दिनों में पूरा करेंगे, यदि D की कार्यक्षमता C की कार्यक्षमता की केवल 40% है?",
+          "options": {
+            "A": "9 17/27 (260/27)",
+            "B": "9 1/3 (28/3)",
+            "C": "9 2/3 (27/3)",
+            "D": "9 7/27 (250/27)"
+          },
+          "handwritten_solution": "AB=25/2, BC=75/4, CA=15; A+B+C=7.5, D=6 (OCR notes: 750/27 = 250/27 = 9 7/27)"
+        }
+      ],
+      "formulas_and_notes": [
+        "Average speed = total distance / total time",
+        "2 equal distances: 2*S1*S2 / (S1 + S2)",
+        "3 equal distances: 3*S1*S2*S3 / (S1*S2 + S2*S3 + S3*S1)",
+        "2 equal times / 3 equal times formulas noted in handwritten margins"
+      ]
+    },
+    {
+      "page": 2,
+      "source": 18,
+      "questions": [
+        {
+          "number": "Q3",
+          "exam": "SSC CGL MAINS 2023",
+          "question_en": "Hari, Kamal and Lalit contested an election in which 6050 votes were polled and none of the votes were invalid. Kamal got 42% more votes than the total votes obtained by Hari and Lalit together. If Lalit obtained only 8% of the total polled votes, find the number of votes obtained by Hari.",
+          "question_hi": "हरि, कमल और ललित ने एक चुनाव लड़ा, जिसमें 6050 वोट पड़े और कोई भी वोट अवैध नहीं था। कमल को हरि और ललित द्वारा प्राप्त कुल वोटों से 42% अधिक वोट मिले। यदि ललित को कुल पड़े वोटों के केवल 8% वोट मिले, तो हरि को प्राप्त वोटों की संख्या ज्ञात कीजिए।",
+          "options": {
+            "A": "1556",
+            "B": "1912",
+            "C": "1668",
+            "D": "2016"
+          },
+          "handwritten_solution": "Lalit = 8% of 6050 = 484; Kamal : (Hari + Lalit) = 142:100; Hari = 2016"
+        },
+        {
+          "number": "Q4",
+          "exam": "SSC CGL MAINS 2023",
+          "question_en": "The compound interest on 10,000 at 20% per annum is 4,641. If the compounding is done half-yearly, then for how many years was the sum invested.",
+          "question_hi": "₹10,000 पर 20% वार्षिक दर से चक्रवृद्धि ब्याज ₹4,641 है। यदि चक्रवृद्धि अर्धवार्षिक रूप से की जाती है, तो मूलधन कितने वर्षों के लिए निवेश किया गया था?",
+          "options": {
+            "A": "6",
+            "B": "2",
+            "C": "4",
+            "D": "3"
+          },
+          "handwritten_solution": "10000 -> 14641 => 10^4 -> 11^4 => 4 half years = 2 years"
+        }
+      ],
+      "formulas_and_notes": [
+        "Election methods: successive method (candidate valid votes), tree method (candidate total votes)",
+        "Election hierarchy: Total votes -> Vote cast / Vote not cast -> Valid votes / Invalid votes -> Candidate A / Candidate B",
+        "CI ratio examples: 10% p.a. yearly (10^4 -> 11^4, 4 years), 25% p.a. half-yearly (1.5 years), 16% p.a. quarterly (25^4 -> 26^4, 1 year)"
+      ]
+    },
+    {
+      "page": 3,
+      "source": 19,
+      "questions": [
+        {
+          "number": "Q5",
+          "exam": "SSC CGL MAINS 2023",
+          "question_en": "The cost of 2 pencils and 3 pens is 55 and the cost of 7 pencils and 2 pens is 65. What is the total price of one pen and one pencil?",
+          "question_hi": "2 पेंसिल और 3 पेन की कीमत ₹55 है तथा 7 पेंसिल और 2 पेन की कीमत ₹65 है। एक पेन और एक पेंसिल की कुल कीमत (₹ में) कितनी है?",
+          "options": {
+            "A": "12",
+            "B": "15",
+            "C": "25",
+            "D": "20"
+          },
+          "handwritten_solution": "Pencil = 5, Pen = 15 => total = 20"
+        },
+        {
+          "number": "Q6",
+          "exam": "SSC CGL MAINS 2023",
+          "question_en": "The marks obtained by 15 students out of a maximum of 25 in a test are given as 13, 11, 16, 15, 18, 12, 13, 14, 10, 22, 15, 21, 20, 17 and 24. Find the product of the modes of this set of data.",
+          "question_hi": "एक परीक्षा में 25 में से 15 विद्यार्थियों द्वारा प्राप्त अंक 13, 11, 16, 15, 18, 12, 13, 14, 10, 22, 15, 21, 20, 17 और 24 हैं। इस आँकड़ा-समूह के बहुलकों का गुणनफल ज्ञात कीजिए।",
+          "options": {
+            "A": "210",
+            "B": "192",
+            "C": "182",
+            "D": "195"
+          },
+          "handwritten_solution": "Modes: 13 and 15 => 13 * 15 = 195"
+        },
+        {
+          "number": "Q7",
+          "exam": "SSC CGL MAINS 2023",
+          "question_en": "A set of data presented in the form of a frequency distribution table with class intervals and their respective frequencies had a mode of 48.5. The lower boundary of the modal class was 46.5, the frequency of the modal class was 34, the frequency of the class interval just preceding the modal class was 32 and the frequency of the class interval just succeeding the modal class was 25. What was the width of the modal class?",
+          "question_hi": "वर्ग-अंतरालों और उनकी संगत बारंबारताओं वाली बारंबारता वितरण सारणी के रूप में प्रस्तुत आँकड़ों का बहुलक 48.5 था। बहुलक वर्ग की निम्न सीमा 46.5 थी; बहुलक वर्ग की बारंबारता 34 थी; बहुलक वर्ग से ठीक पहले वाले वर्ग की बारंबारता 32 थी और बहुलक वर्ग के ठीक बाद वाले वर्ग की बारंबारता 25 थी। बहुलक वर्ग की चौड़ाई क्या थी?",
+          "options": {
+            "A": "10",
+            "B": "11",
+            "C": "10.5",
+            "D": "12"
+          },
+          "handwritten_solution": "48.5 = 46.5 + (2/11)*h => h = 11"
+        }
+      ],
+      "formulas_and_notes": [
+        "Mode = l + ((f1 - f0) / (2*f1 - f0 - f2)) * h",
+        "Empirical formula: Mode = 3*Median - 2*Mean"
+      ]
+    },
+    {
+      "page": 4,
+      "source": 20,
+      "questions": [
+        {
+          "number": "Q8",
+          "exam": "SSC CGL MAINS 2023",
+          "question_en": "At a certain time in a park, the number of heads and the number of legs of monkeys and human visitors were counted, and it was found that there were 54 heads and 148 legs. Find the number of monkeys in the park.",
+          "question_hi": "एक निश्चित समय पर एक पार्क में बंदरों और मानव आगंतुकों के सिरों की संख्या और पैरों की संख्या गिनी गई और पाया गया कि कुल 54 सिर और 148 पैर थे। पार्क में बंदरों की संख्या ज्ञात कीजिए।",
+          "options": {
+            "A": "20",
+            "B": "18",
+            "C": "14",
+            "D": "16"
+          },
+          "handwritten_solution": "54*2 = 108; extra legs = 148 - 108 = 40 => 40/2 = 20 monkeys, 34 humans"
+        },
+        {
+          "number": "Q9",
+          "exam": "SSC CGL MAINS 2023",
+          "question_en": "If P(A U B) = 5/9, P(A' U B') = 13/27, and P(A) = 11/18, then the odds against the event B are:",
+          "question_hi": "यदि P(A U B) = 5/9, P(A' U B') = 13/27 और P(A) = 11/18 है, तो घटना B के प्रतिकूल संयोगानुपात ज्ञात कीजिए।",
+          "options": {
+            "A": "38/17",
+            "B": "47/7",
+            "C": "7/57",
+            "D": "29/25"
+          },
+          "handwritten_solution": "P(B')/P(B) = (29/54) / (25/54) = 29/25"
+        }
+      ],
+      "formulas_and_notes": [
+        "Odds in Favour = P(E) / (1 - P(E)) = Favourable / Unfavourable",
+        "Odds Against = (1 - P(E)) / P(E) = Unfavourable / Favourable",
+        "Mutually Exclusive: P(A ^ B) = empty; Independent: P(A ^ B) = P(A)*P(B)",
+        "Addition Theorem: P(A U B) = P(A) + P(B) - P(A ^ B)",
+        "3-event Addition Theorem: P(A U B U C) = P(A) + P(B) + P(C) - P(A^B) - P(B^C) - P(A^C) + P(A^B^C)"
+      ]
+    },
+    {
+      "page": 5,
+      "source": 21,
+      "questions": [
+        {
+          "number": "Q10",
+          "exam": "SSC CGL MAINS 2023",
+          "question_en": "Two pillars of equal height stand on either side of a roadway which is 150 m wide. At a point in the road between the pillars, the elevations of the pillars are x and y so that tan x = 2/5, tan y = 3/5. Then the height of each pillar is:",
+          "question_hi": "150 m चौड़ी एक सड़क के दोनों ओर समान ऊँचाई वाले दो खंभे खड़े हैं। खंभों के बीच सड़क पर एक बिंदु से खंभों के उन्नयन कोण x और y हैं, जहाँ tan x = 2/5, tan y = 3/5 है। प्रत्येक खंभे की ऊँचाई कितनी है।",
+          "options": {
+            "A": "39 m",
+            "B": "33 m",
+            "C": "36 m",
+            "D": "42 m"
+          },
+          "handwritten_solution": "25 -> 150 => 1 -> 6; height = 36"
+        },
+        {
+          "number": "Q11",
+          "exam": "SSC CGL MAINS 2023",
+          "question_en": "From the top of a tower, the angle of depression of the top of a 10 m high building is 60°. If the distance between the tower and the building is 50*sqrt(3) m, find the height of the tower.",
+          "question_hi": "किसी टावर के शीर्ष से 10m ऊँची इमारत के शीर्ष का अवनमन कोण 60° है। यदि टावर और इमारत के बीच की दूरी 50*sqrt(3) m है, तो टावर की ऊँचाई ज्ञात कीजिए।",
+          "options": {
+            "A": "160 m",
+            "B": "100 m",
+            "C": "140 m",
+            "D": "150 m"
+          },
+          "handwritten_solution": "150 + 10 = 160 m"
+        },
+        {
+          "number": "Q12",
+          "exam": "SSC CGL MAINS 2023",
+          "question_en": "The average weight of the first thirteen persons among fourteen persons is 78 kg. The weight of the 14th person is 39 kg more than the average weight of all the fourteen persons. Find the weight of the 14th person.",
+          "question_hi": "चौदह व्यक्तियों में से पहले तेरह व्यक्तियों का औसत वजन 78 kg है। 14वें व्यक्ति का वजन सभी चौदह व्यक्तियों के औसत वजन से 39 kg अधिक है। 14वें व्यक्ति का वजन ज्ञात कीजिए।",
+          "options": {
+            "A": "120 kg",
+            "B": "118 kg",
+            "C": "110 kg",
+            "D": "98 kg"
+          },
+          "handwritten_solution": "x = 81; x + 39 = 120 kg"
+        }
+      ],
+      "diagrams_and_notes": [
+        "Tower & building diagram: base 50*sqrt(3), building 10, top excess 50, angle 60°",
+        "Alligation diagram for Q12: 78 and (x+39) around x with ratio 13:1"
+      ]
+    },
+    {
+      "page": 6,
+      "source": 22,
+      "questions": [
+        {
+          "number": "Q13",
+          "exam": "SSC CGL MAINS 2023",
+          "question_en": "What is the value of [1/8 + {1/6 × (36/45 ÷ 24/25) − (12/21 × 14/15 ÷ 24/45)} + 27/36]?",
+          "question_hi": "[1/8 + {1/6 × (36/45 ÷ 24/25) − (12/21 × 14/15 ÷ 24/45)} + 27/36] का मान क्या है?",
+          "options": {
+            "A": "1/27",
+            "B": "1/108",
+            "C": "1/72",
+            "D": "1/36"
+          },
+          "handwritten_solution": "1/72"
+        },
+        {
+          "number": "Q14",
+          "exam": "SSC CGL MAINS 2023",
+          "question_en": "An equilateral triangle ABC surmounts a square BCDE. The value of angle EAB + 3*angle AEB is:",
+          "question_hi": "एक समबाहु त्रिभुज ABC, वर्ग BCDE पर स्थित है। angle EAB + 3*angle AEB का मान ज्ञात कीजिए।",
+          "options": {
+            "A": "80°",
+            "B": "280°",
+            "C": "240°",
+            "D": "60°"
+          },
+          "handwritten_solution": "angle EBA = 60° + 90° = 150°; angle EAB = 15°, angle AEB = 15° => 15° + 3*15° = 60°"
+        },
+        {
+          "number": "Q15",
+          "exam": "SSC CGL MAINS 2023",
+          "question_en": "What is the single discount equivalent to the successive discounts of 20%, 35%, and 10%?",
+          "question_hi": "20%, 35% और 10% की क्रमिक छूटों के बराबर एकल छूट कितनी होगी?",
+          "options": {
+            "A": "48.7%",
+            "B": "65.4%",
+            "C": "53.2%",
+            "D": "42.3%"
+          },
+          "handwritten_solution": "53.2%"
+        },
+        {
+          "number": "Q16",
+          "exam": "SSC CGL MAINS 2023",
+          "question_en": "Two friends A and B started a business by investing ₹1,50,000 and ₹2,50,000, respectively. They agreed to distribute their earnings in the same ratio as their investments. After a year, the profit earned was ₹6,00,000. Each of them added ₹50,000 to their respective profits and invested in a different project. If this project gave a yield of ₹4,20,000, then A's share in the profit is:",
+          "question_hi": "दो मित्रों A और B ने क्रमशः ₹1,50,000 और ₹2,50,000 का निवेश करके एक व्यवसाय शुरू किया। उन्होंने अपनी आय को अपने निवेश के अनुपात में बाँटने का समझौता किया। एक वर्ष बाद, अर्जित लाभ ₹6,00,000 था। उनमें से प्रत्येक ने अपने संबंधित लाभ में ₹50,000 जोड़कर एक अलग परियोजना में निवेश किया। यदि इस परियोजना से ₹4,20,000 का लाभ प्राप्त हुआ, तो लाभ में A का हिस्सा कितना होगा?",
+          "options": {
+            "A": "Rs. 165000",
+            "B": "Rs. 184000",
+            "C": "Rs. 235000",
+            "D": "Rs. 197000"
+          },
+          "handwritten_solution": "225000+50000=275000 (11); 375000+50000=425000 (17); 420000 * 11/28 = Rs. 165000"
+        }
+      ],
+      "diagrams_and_notes": []
+    },
+    {
+      "page": 7,
+      "source": 23,
+      "questions": [
+        {
+          "number": "Q17",
+          "exam": "SSC CGL MAINS 2023",
+          "question_en": "If A = (58^2 − 25^2) / (46^2 − 37^2) and B = (26^2 − 15^2) / (56^2 − 15^2), then the value of 1/B − 20/A is:",
+          "question_hi": "यदि A = (58^2 − 25^2) / (46^2 − 37^2) और B = (26^2 − 15^2) / (56^2 − 15^2) है, तो 1/B − 20/A का मान क्या होगा?",
+          "options": {
+            "A": "-1",
+            "B": "2",
+            "C": "1",
+            "D": "0"
+          },
+          "handwritten_solution": "1"
+        },
+        {
+          "number": "Q18",
+          "exam": "SSC CGL MAINS 2023",
+          "question_en": "A six-digit number 11p9q4 is divisible by 24. Then the greatest possible value of the product pq is:",
+          "question_hi": "यदि छह अंकों की संख्या 11p9q4, 24 से विभाज्य है, तो गुणनफल pq का अधिकतम संभव मान ज्ञात कीजिए।",
+          "options": {
+            "A": "32",
+            "B": "68",
+            "C": "42",
+            "D": "56"
+          },
+          "handwritten_solution": "Divisible by 8 and 3 => p*q max = 7 * 8 = 56"
+        },
+        {
+          "number": "Q19",
+          "exam": "SSC CGL MAINS 2023",
+          "question_en": "One chord of a circle is given as 20.5 cm. Then the radius (r) of the circle must be:",
+          "question_hi": "एक वृत्त की एक जीवा की लंबाई 20.5 cm दी गई है। तो वृत्त की त्रिज्या (r) क्या होनी चाहिए?",
+          "options": {
+            "A": "r >= 10.25",
+            "B": "r = 10 cm",
+            "C": "r > 10.25",
+            "D": "r < 10.25"
+          },
+          "handwritten_solution": "chord <= 2r => r >= 20.5/2 = 10.25"
+        },
+        {
+          "number": "Q20",
+          "exam": "SSC CGL MAINS 2023",
+          "question_en": "80 litres of a mixture of spirit and water in the ratio 7:9 is present in a container A. 20 litres of the mixture is transferred to another container B. Then container A is topped up with 20 litres of water. Then 32 litres of the mixture is again transferred to container B. The ratio of water to spirit of the mixture in container B is equal to:",
+          "question_hi": "एक कंटेनर A में स्पिरिट और पानी का 80 लीटर मिश्रण 7:9 के अनुपात में है। इस मिश्रण के 20 लीटर को दूसरे कंटेनर B में स्थानांतरित किया जाता है। फिर कंटेनर A में 20 लीटर पानी मिलाया जाता है। इसके बाद कंटेनर A से 32 लीटर मिश्रण दोबारा कंटेनर B में स्थानांतरित किया जाता है। कंटेनर B में मिश्रण में पानी और स्पिरिट का अनुपात ज्ञात कीजिए।",
+          "options": {
+            "A": "41:87",
+            "B": "77:131",
+            "C": "131:77",
+            "D": "87:41"
+          },
+          "handwritten_solution": "Container B has 52 litres; notes mark 87:41 (sum 128)"
+        }
+      ],
+      "diagrams_and_notes": []
+    },
+    {
+      "page": 8,
+      "source": 24,
+      "questions": [
+        {
+          "number": "Q21",
+          "exam": "SSC CGL MAINS 2023",
+          "question_en": "Three cards are drawn one after another with replacement from a pack of cards. What is the probability of getting the first card a Jack, the second card a black card, and the third card an even-numbered card?",
+          "question_hi": "ताश की एक गड्डी से प्रतिस्थापन के साथ एक के बाद एक तीन पत्ते निकाले जाते हैं। पहले पत्ते के गुलाम, दूसरे पत्ते के काले पत्ते और तीसरे पत्ते के सम संख्या वाला पत्ता होने की प्रायिकता क्या है?",
+          "options": {
+            "A": "25/26",
+            "B": "5/338",
+            "C": "5/169",
+            "D": "20/338"
+          },
+          "handwritten_solution": "(4/52)*(26/52)*(20/52) = 5/338"
+        },
+        {
+          "number": "Q22",
+          "exam": "SSC CGL MAINS 2023",
+          "question_en": "The simple interest earned on ₹2,800 at 10% per annum for 3 years is x, and ₹1,736 is the simple interest earned on ₹6,200 at 14% per annum for y years. What is the value of x/y?",
+          "question_hi": "₹2,800 पर 10% वार्षिक दर से 3 वर्षों में प्राप्त साधारण ब्याज ₹x है और ₹6,200 पर 14% वार्षिक दर से y वर्षों में प्राप्त साधारण ब्याज ₹1,736 है। x/y का मान क्या है?",
+          "options": {
+            "A": "380",
+            "B": "550",
+            "C": "140",
+            "D": "420"
+          },
+          "handwritten_solution": "x = 840, y = 2 => x/y = 420"
+        },
+        {
+          "number": "Q23",
+          "exam": "SSC CGL MAINS 2023",
+          "question_en": "B purchased 15 kg apples at the rate of 180 per kg from a wholesaler who uses a weight of 950 grams for the kg weight. B sold all these apples at 180 per kg but used a weight of 750 grams for the kg weight. Find the percentage profit earned by B in the transaction (correct to 2 places of decimal).",
+          "question_hi": "B ने एक थोक विक्रेता से ₹180 प्रति kg की दर से 15 kg सेब खरीदे, जो 1 kg के लिए 950 ग्राम का बाट इस्तेमाल करता है। B ने सभी सेब ₹180 प्रति kg की दर से बेचे, लेकिन 1 kg के लिए 750 ग्राम का बाट इस्तेमाल किया। इस लेन-देन में B द्वारा अर्जित लाभ प्रतिशत ज्ञात कीजिए।",
+          "options": {
+            "A": "22.55%",
+            "B": "33.33%",
+            "C": "26.67%",
+            "D": "25.75%"
+          },
+          "handwritten_solution": "CP: 950 -> 1000; SP: 750 -> 1000 => 26.67%"
+        }
+      ],
+      "formulas_and_notes": [
+        "Deck breakdown: 52 cards (26 black: 13 club, 13 spade; 26 red: 13 diamond, 13 heart; numbered 2-10 plus face cards)"
+      ]
+    }
+  ]
+}

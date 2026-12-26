@@ -82,12 +82,20 @@ const LANGUAGE_CARDS: {
 function summarizeExams(exams: string[]): string {
   if (exams.length === 0) return "SSC CGL Mains";
   if (exams.length === 1) return exams[0].replace("SSC CGL MAINS", "CGL Mains").trim();
-  const has22 = exams.some((e) => e.includes("2022"));
-  const has24 = exams.some((e) => e.includes("2024"));
-  const hasExt = exams.some((e) => e.includes("EXTENDED"));
-  if (has22 && has24 && hasExt) return "Mains ’22, ’24 & +1";
-  if (has22 && has24) return "CGL Mains ’22 & ’24";
-  return `${exams.length} Tags`;
+
+  const years = Array.from(
+    new Set(
+      exams
+        .map((exam) => exam.match(/20\d{2}/)?.[0])
+        .filter((year): year is string => Boolean(year))
+    )
+  ).sort();
+
+  if (years.length === 0) return `${exams.length} Tags`;
+  if (years.length <= 3) {
+    return `Mains ${years.map((year) => `’${year.slice(2)}`).join(", ")}`;
+  }
+  return `Mains ’${years[0].slice(2)}–’${years[years.length - 1].slice(2)}`;
 }
 
 export function SetupScreen({
@@ -129,7 +137,7 @@ export function SetupScreen({
   ];
 
   return (
-    <div className="mx-auto max-w-5xl px-4 py-6 sm:px-6 sm:py-12">
+    <div className="mx-auto max-w-6xl px-4 py-6 sm:px-6 sm:py-10">
       {/* Header Hero */}
       <div className="mb-6 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:mb-8 sm:p-8">
         <div className="space-y-3">
@@ -172,7 +180,7 @@ export function SetupScreen({
               </span>
             )}
           </div>
-          <div className="grid gap-3 sm:grid-cols-3">
+          <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
             {meta.availableSets.map((item) => {
               const active = item.id === activeSetId;
               return (
@@ -187,9 +195,9 @@ export function SetupScreen({
                       : "border-slate-200 bg-slate-50/40 hover:border-indigo-300 hover:bg-white"
                   }`}
                 >
-                  <div className="flex items-center justify-between gap-2">
-                    <span className="truncate text-sm font-bold text-slate-900">
-                      {isHi ? item.titleHi : item.title}
+                  <div className="mb-2 flex items-center justify-between gap-2">
+                    <span className="rounded-full bg-white px-2 py-0.5 text-[10px] font-bold tracking-wide text-slate-500 ring-1 ring-slate-200">
+                      {item.lecture}
                     </span>
                     <span
                       className={`shrink-0 rounded-full px-2 py-0.5 text-[11px] font-bold tabular-nums ${
@@ -200,6 +208,9 @@ export function SetupScreen({
                     >
                       {item.totalQuestions} Q
                     </span>
+                  </div>
+                  <div className="text-sm font-bold text-slate-900">
+                    {isHi ? item.titleHi : item.title}
                   </div>
                   <p className="mt-1 text-xs leading-snug text-slate-600">
                     {isHi ? item.subtitleHi : item.subtitle}
@@ -256,7 +267,9 @@ export function SetupScreen({
               </span>{" "}
               {activeSetId === "practise01" && isHi
                 ? "मूल PDF/OCR में Q39 अनुपस्थित है, इसलिए Q1 से Q59 तक कुल 58 प्रश्न मैप किए गए हैं।"
-                : meta.notes[0]}
+                : isHi
+                  ? "स्रोत नोट्स OCR से आए हैं। अधूरे या गड़बड़ प्रश्नों को आधिकारिक पेपर के अनुसार सुधारकर अभ्यास में जोड़ा गया है।"
+                  : meta.notes[0]}
             </div>
           </div>
         )}
@@ -333,7 +346,9 @@ export function SetupScreen({
                 </h2>
                 <p className="text-xs text-slate-500">
                   {isEnglishOnlySet
-                    ? "This extended set (practise02.json) contains British English questions & solutions."
+                    ? isHi
+                      ? "यह सेट केवल अंग्रेज़ी में उपलब्ध है।"
+                      : "This set is available in English only."
                     : isHi
                       ? "आप टेस्ट या विश्लेषण के दौरान भी भाषा बदल सकते हैं"
                       : "You can switch languages anytime during the test or review"}
@@ -381,7 +396,11 @@ export function SetupScreen({
                       {card.title}
                     </div>
                     <div className="mt-1 text-xs leading-relaxed text-slate-500">
-                      {unavailable ? "Not available in practise02.json" : card.subtitle}
+                      {unavailable
+                        ? isHi
+                          ? "इस सेट में उपलब्ध नहीं"
+                          : "Not available for this set"
+                        : card.subtitle}
                     </div>
                   </button>
                 );

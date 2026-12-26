@@ -20,6 +20,7 @@ import { formatDuration, formatMathText } from "@/lib/mathFormat";
 import { getTopicLabel } from "@/lib/uiCopy";
 import { FrequencyTable } from "./FrequencyTable";
 import { LanguageSwitcher } from "./LanguageSwitcher";
+import { QuestionDiagram } from "./QuestionDiagram";
 
 type ReviewFilter = "all" | "wrong" | "skipped" | "correct" | "marked";
 type AnalysisTab = "review" | "topics" | "formulas";
@@ -540,6 +541,9 @@ export function AnalysisScreen({
                     </div>
 
                     {q.table && <FrequencyTable table={q.table} language={language} />}
+                    {q.diagrams && q.diagrams.length > 0 && (
+                      <QuestionDiagram diagrams={q.diagrams} />
+                    )}
 
                     {/* Options with Clear Comparison */}
                     <div className="mt-4 grid gap-2.5 sm:grid-cols-2">
@@ -815,7 +819,7 @@ export function AnalysisScreen({
                   <span className="inline-flex items-center rounded-md bg-indigo-100 px-2 py-0.5 text-xs font-bold text-indigo-800">
                     {isHi ? `पृष्ठ ${group.page}` : `Page ${group.page}`}
                   </span>
-                  {group.source && result.meta.setId === "combined" && (
+                  {group.source && (
                     <span className="inline-flex items-center rounded-md bg-slate-200/80 px-2 py-0.5 text-[11px] font-medium text-slate-700">
                       {group.source}
                     </span>

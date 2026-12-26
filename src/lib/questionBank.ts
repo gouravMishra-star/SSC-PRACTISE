@@ -1,13 +1,20 @@
 import "server-only";
 import rawData1 from "../../practise01.json";
 import rawData2 from "../../practise02.json";
+import rawData3 from "../../practise03.json";
+import rawData4 from "../../practise04.json";
+import rawData5 from "../../practise05.json";
 import { SOLUTIONS_PART_1, type SolutionEntry } from "./solutionsPart1";
 import { SOLUTIONS_PART_2 } from "./solutionsPart2";
+import { SOLUTIONS_PRACTISE_03 } from "./solutionsPart3";
+import { SOLUTIONS_PRACTISE_04 } from "./solutionsPart4";
+import { SOLUTIONS_PRACTISE_05 } from "./solutionsPart5";
 import type {
   DocumentMeta,
   FormulaPageGroup,
   OptionKey,
   PublicQuestion,
+  QuestionDiagram,
   QuestionTable,
   QuizSetId,
   QuizSetOption,
@@ -17,6 +24,7 @@ import type {
   Topic,
   TopicStat,
 } from "./types";
+import { QUIZ_SET_IDS } from "./types";
 
 const SOLUTIONS_P1: Record<string, SolutionEntry> = {
   ...SOLUTIONS_PART_1,
@@ -84,17 +92,51 @@ interface RawDatasetP2 {
   pages: RawPageP2[];
 }
 
+interface RawDiagram {
+  question_ref: string;
+  description: string;
+  svg: string;
+}
+
+interface RawQuestionBilingual {
+  number: string;
+  exam: string;
+  question_en?: string;
+  question_hi?: string;
+  table?: QuestionTable;
+  options?: Record<string, string>;
+  handwritten_solution?: string | null;
+}
+
+interface RawPageBilingual {
+  page: number;
+  questions: RawQuestionBilingual[];
+  formulas_and_notes?: string[];
+  diagrams_and_notes?: string[];
+  diagrams?: RawDiagram[];
+}
+
+interface RawDatasetBilingual {
+  document: {
+    file_name: string;
+    series: string;
+    type: string;
+    lecture: string;
+    brand: string;
+    total_pages: number;
+    notes: string[];
+  };
+  pages: RawPageBilingual[];
+}
+
 const dataset1 = rawData1 as RawDatasetP1;
 const dataset2 = rawData2 as RawDatasetP2;
+const dataset3 = rawData3 as RawDatasetBilingual;
+const dataset4 = rawData4 as RawDatasetBilingual;
+const dataset5 = rawData5 as RawDatasetBilingual;
 
 const OPTION_KEYS: OptionKey[] = ["A", "B", "C", "D"];
 
-/**
- * Normalizes inconsistent option keys from JSON datasets:
- * - Q1 (practise01) uses lowercase ("a", "b", "c", "d")
- * - Q58 (practise01) uses numeric ("1", "2", "3", "4")
- * - All others use uppercase ("A", "B", "C", "D")
- */
 function normalizeOptions(rawOptions: Record<string, string>): Record<OptionKey, string> {
   const numericMap: Record<string, OptionKey> = {
     "1": "A",
@@ -148,6 +190,35 @@ function computeTopicCounts(questions: { topic: Topic }[]): { name: Topic; count
   return Array.from(counts.entries())
     .map(([name, count]) => ({ name, count }))
     .sort((a, b) => b.count - a.count);
+}
+
+function canonicalQuestionNumber(raw: string): string {
+  const match = raw.toUpperCase().match(/Q\s*(\d+)/);
+  return match ? `Q${match[1]}` : raw;
+}
+
+function isSafeSvg(svg: string): boolean {
+  const trimmed = svg.trim();
+  return (
+    trimmed.startsWith("<svg") &&
+    !/<script/i.test(trimmed) &&
+    !/\son\w+\s*=/i.test(trimmed) &&
+    !/javascript:/i.test(trimmed)
+  );
+}
+
+function diagramsForQuestion(page: RawPageBilingual, number: string): QuestionDiagram[] {
+  return (page.diagrams ?? [])
+    .filter((diagram) => {
+      const ref = diagram.question_ref.toUpperCase();
+      return ref === number || ref.startsWith(`${number} `) || ref.startsWith(`${number}&`);
+    })
+    .filter((diagram) => isSafeSvg(diagram.svg))
+    .map((diagram) => ({
+      questionRef: diagram.question_ref,
+      description: diagram.description,
+      svg: diagram.svg,
+    }));
 }
 
 interface InternalQuestion extends PublicQuestion {
@@ -301,55 +372,261 @@ function buildBankP2(): InternalBank {
   };
 }
 
+function mergeBilingualQuestions(dataset: RawDatasetBilingual): Array<
+  RawQuestionBilingual & {
+    page: number;
+    pageFormulas: string[];
+    diagrams: QuestionDiagram[];
+  }
+> {
+  const merged: Array<
+    RawQuestionBilingual & {
+      page: number;
+      pageFormulas: string[];
+      diagrams: QuestionDiagram[];
+    }
+  > = [];
+
+  for (const page of dataset.pages) {
+    const pageFormulas = [...(page.formulas_and_notes ?? []), ...(page.diagrams_and_notes ?? [])];
+
+    for (const raw of page.questions) {
+      const number = canonicalQuestionNumber(raw.number);
+      const existing = merged.find((item) => item.number === number);
+      const diagrams = diagramsForQuestion(page, number);
+
+      if (existing) {
+        existing.question_en = existing.question_en || raw.question_en;
+        existing.question_hi = existing.question_hi || raw.question_hi;
+        existing.table = existing.table ?? raw.table;
+        existing.options = existing.options ?? raw.options;
+        existing.handwritten_solution = raw.handwritten_solution ?? existing.handwritten_solution;
+        existing.pageFormulas = Array.from(new Set([...existing.pageFormulas, ...pageFormulas]));
+        existing.diagrams = [...existing.diagrams, ...diagrams];
+        continue;
+      }
+
+      merged.push({
+        ...raw,
+        number,
+        page: page.page,
+        pageFormulas,
+        diagrams,
+      });
+    }
+  }
+
+  return merged;
+}
+
+function buildBilingualBank(args: {
+  setId: Exclude<QuizSetId, "practise01" | "practise02" | "combined">;
+  fileName: string;
+  sourceLabel: string;
+  title: string;
+  dataset: RawDatasetBilingual;
+  solutions: Record<string, SolutionEntry>;
+  idPrefix: string;
+}): InternalBank {
+  const questions: InternalQuestion[] = [];
+  const formulaSheet: FormulaPageGroup[] = [];
+  const examSet = new Set<string>();
+  const merged = mergeBilingualQuestions(args.dataset);
+
+  for (const page of args.dataset.pages) {
+    const items = [...(page.formulas_and_notes ?? []), ...(page.diagrams_and_notes ?? [])];
+    if (items.length) {
+      formulaSheet.push({
+        key: `${args.idPrefix}-${page.page}`,
+        page: page.page,
+        source: args.fileName,
+        items,
+      });
+    }
+  }
+
+  for (const q of merged) {
+    const solution = args.solutions[q.number];
+    if (!solution) {
+      throw new Error(`Missing solution mapping for ${args.fileName} question ${q.number}`);
+    }
+    if (!q.question_en || !q.options) {
+      throw new Error(`Incomplete question payload for ${args.fileName} ${q.number}`);
+    }
+
+    examSet.add(q.exam);
+    questions.push({
+      id: `${args.idPrefix}-${q.number}`,
+      number: q.number,
+      page: q.page,
+      exam: q.exam,
+      sourceLabel: args.sourceLabel,
+      question_en: q.question_en,
+      question_hi: q.question_hi ?? "",
+      ...(q.table ? { table: q.table } : {}),
+      ...(q.diagrams.length ? { diagrams: q.diagrams } : {}),
+      options: normalizeOptions(q.options),
+      topic: solution.topic,
+      ocrNoteDuringTest: solution.ocrNoteDuringTest,
+      handwrittenSolution: q.handwritten_solution ?? null,
+      pageFormulas: q.pageFormulas,
+      solution,
+    });
+  }
+
+  return {
+    meta: {
+      setId: args.setId,
+      fileName: args.fileName,
+      title: args.title,
+      series: args.dataset.document.series,
+      type: args.dataset.document.type,
+      lecture: args.dataset.document.lecture,
+      brand: args.dataset.document.brand,
+      totalPages: args.dataset.document.total_pages,
+      totalQuestions: questions.length,
+      hasHindi: questions.some((q) => Boolean(q.question_hi)),
+      notes: args.dataset.document.notes,
+      exams: Array.from(examSet),
+      topics: computeTopicCounts(questions),
+    },
+    questions,
+    formulaSheet,
+  };
+}
+
 const BANK_P1 = buildBankP1();
 const BANK_P2 = buildBankP2();
+const BANK_P3 = buildBilingualBank({
+  setId: "practise03",
+  fileName: "practise03.json",
+  sourceLabel: "Lecture-3",
+  title: "Lecture-3 · SSC CGL Mains 2023 (Bilingual)",
+  dataset: dataset3,
+  solutions: SOLUTIONS_PRACTISE_03,
+  idPrefix: "p3",
+});
+const BANK_P4 = buildBilingualBank({
+  setId: "practise04",
+  fileName: "practise04.json",
+  sourceLabel: "Lecture-2",
+  title: "Lecture-2 · SSC CGL Mains 2024 (Bilingual)",
+  dataset: dataset4,
+  solutions: SOLUTIONS_PRACTISE_04,
+  idPrefix: "p4",
+});
+const BANK_P5 = buildBilingualBank({
+  setId: "practise05",
+  fileName: "practise05.json",
+  sourceLabel: "Lecture-1",
+  title: "Lecture-1 · SSC CGL Mains 2025 (Bilingual)",
+  dataset: dataset5,
+  solutions: SOLUTIONS_PRACTISE_05,
+  idPrefix: "p5",
+});
+
+function withDisplayPrefix(questions: InternalQuestion[], prefix: string): InternalQuestion[] {
+  return questions.map((q) => ({ ...q, number: `${prefix}-${q.number}` }));
+}
 
 const COMBINED_QUESTIONS: InternalQuestion[] = [
-  ...BANK_P1.questions.map((q) => ({ ...q, number: `P1-${q.number}` })),
-  ...BANK_P2.questions.map((q) => ({ ...q, number: `P2-${q.number}` })),
+  ...withDisplayPrefix(BANK_P5.questions, "L1"),
+  ...withDisplayPrefix(BANK_P4.questions, "L2"),
+  ...withDisplayPrefix(BANK_P3.questions, "L3"),
+  ...withDisplayPrefix(BANK_P1.questions, "L4"),
+  ...withDisplayPrefix(BANK_P2.questions, "L+"),
 ];
 
 const BANK_COMBINED: InternalBank = {
   meta: {
     setId: "combined",
-    fileName: "practise01.json + practise02.json",
-    title: "Combined Practice Set (Lecture-4 + Level +1)",
+    fileName: "practise01.json … practise05.json",
+    title: "Combined Full Mock (Lectures 1–4 + Level +1)",
     series: dataset1.document.series,
     type: "Combined Mock Test",
-    lecture: "LECTURE-4 + EXTENDED",
+    lecture: "ALL LECTURES",
     brand: dataset1.document.brand,
-    totalPages: BANK_P1.meta.totalPages + BANK_P2.meta.totalPages,
+    totalPages:
+      BANK_P1.meta.totalPages +
+      BANK_P2.meta.totalPages +
+      BANK_P3.meta.totalPages +
+      BANK_P4.meta.totalPages +
+      BANK_P5.meta.totalPages,
     totalQuestions: COMBINED_QUESTIONS.length,
     hasHindi: true,
-    difficultyLevel: "SSC CGL Mains + Level +1",
+    difficultyLevel: "SSC CGL Mains Lectures 1–4 + Level +1",
     notes: [
-      `Combines ${BANK_P1.meta.totalQuestions} bilingual questions from practise01.json and ${BANK_P2.meta.totalQuestions} Level +1 British English questions from practise02.json.`,
-      "Questions from practise02.json are shown in English only.",
+      `Combines Lecture-1 (${BANK_P5.meta.totalQuestions}), Lecture-2 (${BANK_P4.meta.totalQuestions}), Lecture-3 (${BANK_P3.meta.totalQuestions}), Lecture-4 (${BANK_P1.meta.totalQuestions}) and Level +1 (${BANK_P2.meta.totalQuestions}).`,
+      "Level +1 questions from practise02.json are shown in English only.",
     ],
-    exams: Array.from(new Set([...BANK_P1.meta.exams, ...BANK_P2.meta.exams])),
+    exams: Array.from(
+      new Set([
+        ...BANK_P5.meta.exams,
+        ...BANK_P4.meta.exams,
+        ...BANK_P3.meta.exams,
+        ...BANK_P1.meta.exams,
+        ...BANK_P2.meta.exams,
+      ])
+    ),
     topics: computeTopicCounts(COMBINED_QUESTIONS),
   },
   questions: COMBINED_QUESTIONS,
-  formulaSheet: [...BANK_P1.formulaSheet, ...BANK_P2.formulaSheet],
+  formulaSheet: [
+    ...BANK_P5.formulaSheet,
+    ...BANK_P4.formulaSheet,
+    ...BANK_P3.formulaSheet,
+    ...BANK_P1.formulaSheet,
+    ...BANK_P2.formulaSheet,
+  ],
 };
 
 const AVAILABLE_SETS: QuizSetOption[] = [
   {
+    id: "practise05",
+    title: "Lecture-1",
+    titleHi: "लेक्चर-1",
+    subtitle: `${BANK_P5.meta.totalQuestions} Qs · Bilingual · CGL Mains ’25`,
+    subtitleHi: `${BANK_P5.meta.totalQuestions} प्रश्न · द्विभाषी · CGL Mains ’25`,
+    lecture: "LECTURE-1",
+    totalQuestions: BANK_P5.meta.totalQuestions,
+    hasHindi: true,
+  },
+  {
+    id: "practise04",
+    title: "Lecture-2",
+    titleHi: "लेक्चर-2",
+    subtitle: `${BANK_P4.meta.totalQuestions} Qs · Bilingual · CGL Mains ’24`,
+    subtitleHi: `${BANK_P4.meta.totalQuestions} प्रश्न · द्विभाषी · CGL Mains ’24`,
+    lecture: "LECTURE-2",
+    totalQuestions: BANK_P4.meta.totalQuestions,
+    hasHindi: true,
+  },
+  {
+    id: "practise03",
+    title: "Lecture-3",
+    titleHi: "लेक्चर-3",
+    subtitle: `${BANK_P3.meta.totalQuestions} Qs · Bilingual · CGL Mains ’23`,
+    subtitleHi: `${BANK_P3.meta.totalQuestions} प्रश्न · द्विभाषी · CGL Mains ’23`,
+    lecture: "LECTURE-3",
+    totalQuestions: BANK_P3.meta.totalQuestions,
+    hasHindi: true,
+  },
+  {
     id: "practise01",
-    title: "Lecture-4 (Original)",
-    titleHi: "लेक्चर-4 (मूल सेट)",
-    subtitle: "58 Qs · Bilingual EN + HI · CGL Mains ’22 & ’24",
-    subtitleHi: "58 प्रश्न · द्विभाषी EN + HI · CGL Mains ’22 & ’24",
+    title: "Lecture-4",
+    titleHi: "लेक्चर-4",
+    subtitle: `${BANK_P1.meta.totalQuestions} Qs · Bilingual · CGL Mains ’22 & ’24`,
+    subtitleHi: `${BANK_P1.meta.totalQuestions} प्रश्न · द्विभाषी · CGL Mains ’22 & ’24`,
     lecture: "LECTURE-4",
     totalQuestions: BANK_P1.meta.totalQuestions,
     hasHindi: true,
   },
   {
     id: "practise02",
-    title: "Level +1 (Extended)",
-    titleHi: "लेवल +1 (विस्तारित)",
-    subtitle: "20 Qs · English (UK) · Multi-step Mains + 1",
-    subtitleHi: "20 प्रश्न · अंग्रेज़ी (UK) · Mains + 1",
+    title: "Level +1",
+    titleHi: "लेवल +1",
+    subtitle: `${BANK_P2.meta.totalQuestions} Qs · English (UK) · Multi-step`,
+    subtitleHi: `${BANK_P2.meta.totalQuestions} प्रश्न · अंग्रेज़ी (UK) · बहु-चरणीय`,
     lecture: "LECTURE-4-EXTENDED",
     totalQuestions: BANK_P2.meta.totalQuestions,
     hasHindi: false,
@@ -359,8 +636,8 @@ const AVAILABLE_SETS: QuizSetOption[] = [
     id: "combined",
     title: "Combined Full Mock",
     titleHi: "संयुक्त फुल मॉक",
-    subtitle: `All ${COMBINED_QUESTIONS.length} Qs · Original + Level +1`,
-    subtitleHi: `सभी ${COMBINED_QUESTIONS.length} प्रश्न · मूल + लेवल +1`,
+    subtitle: `All ${COMBINED_QUESTIONS.length} Qs · Lectures 1–4 + Level +1`,
+    subtitleHi: `सभी ${COMBINED_QUESTIONS.length} प्रश्न · लेक्चर 1–4 + लेवल +1`,
     lecture: "ALL SETS",
     totalQuestions: COMBINED_QUESTIONS.length,
     hasHindi: true,
@@ -370,17 +647,22 @@ const AVAILABLE_SETS: QuizSetOption[] = [
 const BANKS: Record<QuizSetId, InternalBank> = {
   practise01: BANK_P1,
   practise02: BANK_P2,
+  practise03: BANK_P3,
+  practise04: BANK_P4,
+  practise05: BANK_P5,
   combined: BANK_COMBINED,
 };
 
-// Unified lookup map by internal question ID (no collisions: P1 uses Q*, P2 uses p2-Q*)
 const QUESTION_MAP = new Map<string, InternalQuestion>();
-for (const q of BANK_P1.questions) QUESTION_MAP.set(q.id, q);
-for (const q of BANK_P2.questions) QUESTION_MAP.set(q.id, q);
+for (const bank of [BANK_P1, BANK_P2, BANK_P3, BANK_P4, BANK_P5]) {
+  for (const q of bank.questions) QUESTION_MAP.set(q.id, q);
+}
 
 export function normalizeSetId(raw: string | null | undefined): QuizSetId {
-  if (raw === "practise02" || raw === "combined") return raw;
-  return "practise01";
+  if (raw && (QUIZ_SET_IDS as string[]).includes(raw)) {
+    return raw as QuizSetId;
+  }
+  return "practise05";
 }
 
 function getFullMeta(setId: QuizSetId): DocumentMeta {
@@ -390,19 +672,8 @@ function getFullMeta(setId: QuizSetId): DocumentMeta {
   };
 }
 
-/**
- * Returns sanitized questions for the active test session.
- * NO answers, NO handwritten solutions, NO explanations, NO formula hints are exposed.
- */
-export function getPublicQuiz(rawSetId?: string | null): {
-  setId: QuizSetId;
-  meta: DocumentMeta;
-  questions: PublicQuestion[];
-} {
-  const setId = normalizeSetId(rawSetId);
-  const bank = BANKS[setId];
-
-  const sanitized: PublicQuestion[] = bank.questions.map((q) => ({
+function toPublicQuestion(q: InternalQuestion): PublicQuestion {
+  return {
     id: q.id,
     number: q.number,
     page: q.page,
@@ -411,6 +682,7 @@ export function getPublicQuiz(rawSetId?: string | null): {
     question_en: q.question_en,
     question_hi: q.question_hi,
     ...(q.table ? { table: q.table } : {}),
+    ...(q.diagrams ? { diagrams: q.diagrams } : {}),
     options: {
       A: q.options.A,
       B: q.options.B,
@@ -420,18 +692,24 @@ export function getPublicQuiz(rawSetId?: string | null): {
     topic: q.topic,
     ...(q.subTopic ? { subTopic: q.subTopic } : {}),
     ...(q.ocrNoteDuringTest ? { ocrNoteDuringTest: q.ocrNoteDuringTest } : {}),
-  }));
+  };
+}
+
+export function getPublicQuiz(rawSetId?: string | null): {
+  setId: QuizSetId;
+  meta: DocumentMeta;
+  questions: PublicQuestion[];
+} {
+  const setId = normalizeSetId(rawSetId);
+  const bank = BANKS[setId];
 
   return {
     setId,
     meta: getFullMeta(setId),
-    questions: sanitized,
+    questions: bank.questions.map(toPublicQuestion),
   };
 }
 
-/**
- * Grades a completed test submission on the server and returns full analysis & explanations.
- */
 export function gradeSubmission(payload: SubmitRequest): SubmitResponse {
   const setId = normalizeSetId(payload.setId);
   const bank = BANKS[setId];
@@ -445,7 +723,6 @@ export function gradeSubmission(payload: SubmitRequest): SubmitResponse {
       ? payload.questionIds.filter((id) => QUESTION_MAP.has(id))
       : bank.questions.map((q) => q.id);
 
-  // Deduplicate while preserving order
   const seen = new Set<string>();
   const uniqueIds = requestedIds.filter((id) => {
     if (seen.has(id)) return false;
@@ -453,7 +730,6 @@ export function gradeSubmission(payload: SubmitRequest): SubmitResponse {
     return true;
   });
 
-  // In combined mode, preserve P1-/P2- display prefixes
   const displayNumberMap = new Map(bank.questions.map((q) => [q.id, q.number]));
 
   let correct = 0;
@@ -518,18 +794,7 @@ export function gradeSubmission(payload: SubmitRequest): SubmitResponse {
     const timeSec = Math.max(0, Math.round(payload.perQuestionTime?.[id] ?? 0));
 
     return {
-      id: q.id,
-      number: displayNumberMap.get(id) ?? q.number,
-      page: q.page,
-      exam: q.exam,
-      ...(q.sourceLabel ? { sourceLabel: q.sourceLabel } : {}),
-      question_en: q.question_en,
-      question_hi: q.question_hi,
-      ...(q.table ? { table: q.table } : {}),
-      options: q.options,
-      topic: q.topic,
-      ...(q.subTopic ? { subTopic: q.subTopic } : {}),
-      ...(q.ocrNoteDuringTest ? { ocrNoteDuringTest: q.ocrNoteDuringTest } : {}),
+      ...toPublicQuestion({ ...q, number: displayNumberMap.get(id) ?? q.number }),
       selectedAnswer,
       correctAnswer: q.solution.answer,
       status,

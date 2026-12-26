@@ -17,6 +17,7 @@ import { formatDuration, formatMathText } from "@/lib/mathFormat";
 import { getTopicLabel } from "@/lib/uiCopy";
 import { FrequencyTable } from "./FrequencyTable";
 import { LanguageSwitcher } from "./LanguageSwitcher";
+import { QuestionDiagram } from "./QuestionDiagram";
 
 const OPTION_KEYS: OptionKey[] = ["A", "B", "C", "D"];
 
@@ -242,7 +243,7 @@ export function TestScreen({
           </div>
 
           <div className="flex shrink-0 items-center gap-1.5 sm:gap-3">
-            <div className="hidden sm:block">
+            <div className="hidden md:block">
               <LanguageSwitcher value={language} onChange={onLanguageChange} compact />
             </div>
 
@@ -306,7 +307,7 @@ export function TestScreen({
           )}
 
           {/* Mobile language switcher */}
-          <div className="mb-3 flex items-center justify-between sm:hidden">
+          <div className="mb-3 flex items-center justify-between md:hidden">
             <LanguageSwitcher value={language} onChange={onLanguageChange} compact />
             <span className="text-[11px] font-medium text-slate-500">
               {markingScheme === "ssc" ? "+3 / -1" : "+1 / 0"}
@@ -383,6 +384,10 @@ export function TestScreen({
             {/* Optional Table (e.g., Q18) */}
             {currentQ.table && (
               <FrequencyTable table={currentQ.table} language={language} />
+            )}
+
+            {currentQ.diagrams && currentQ.diagrams.length > 0 && (
+              <QuestionDiagram diagrams={currentQ.diagrams} />
             )}
 
             {/* Options Grid */}

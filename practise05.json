@@ -1,0 +1,594 @@
+{
+  "document": {
+    "file_name": "1798019685.pdf",
+    "series": "MATHS GRIND SERIES",
+    "type": "Class Notes",
+    "lecture": "LECTURE-1",
+    "brand": "MATHS MANIA",
+    "total_pages": 12,
+    "notes": [
+      "Complete conversion preserving English and Hindi questions, options, exam tags, formulas, tables, handwritten annotations, and inline SVG diagrams.",
+      "Handwritten OCR contains minor scan/symbol artifacts; original and cleaned readings are noted inline."
+    ]
+  },
+  "pages": [
+    {
+      "page": 1,
+      "source": 37,
+      "questions": [
+        {
+          "number": "Q1",
+          "exam": "SSC CGL MAINS 2025",
+          "question_en": "A set of n values X1, X2, ..., Xn has a standard deviation of 5. The standard deviation of n values (X1 - 7, X2 - 7, ..., Xn - 7) will be:",
+          "question_hi": "n मानों X1, X2, ..., Xn का मानक विचलन 5 है। यदि प्रत्येक मान में से 7 घटा दिया जाए, तो नए मानों (X1 - 7, X2 - 7, ..., Xn - 7) का मानक विचलन क्या होगा?",
+          "options": {
+            "A": "5",
+            "B": "7",
+            "C": "10",
+            "D": "0"
+          },
+          "handwritten_solution": "ALL DATA ± a => SD, variance (sigma^2) remains same => 5"
+        },
+        {
+          "number": "Q2",
+          "exam": "SSC CGL MAINS 2025",
+          "question_en": "If sin theta / x = cos theta / y, then sin theta - cos theta equals:",
+          "question_hi": "यदि sin theta / x = cos theta / y हो, तो sin theta - cos theta का मान क्या होगा?",
+          "options": {
+            "A": "(5x - y) / (3*sqrt(x^2 + y^2))",
+            "B": "(x - y) / sqrt(3x^2 + 5y^2)",
+            "C": "(x - y) / sqrt(x^2 + y^2)",
+            "D": "(x - y) / (2*sqrt(x^2 + y^2))"
+          },
+          "handwritten_solution": "tan theta = x/y; H = sqrt(x^2 + y^2) => (x - y) / sqrt(x^2 + y^2)"
+        }
+      ],
+      "formulas_and_notes": [
+        "Change in Mean, Median, Mode, Variance, SD: adding/subtracting a shifts mean/median/mode by ±a; SD and variance remain unchanged.",
+        "Multiplying/dividing all data by k scales mean/median/mode/SD by k (or 1/k) and variance by k^2 (or 1/k^2).",
+        "Triplets: (1+x^2, 1-x^2 or x^2-1, 2x) and (m^2+n^2, m^2-n^2 or n^2-m^2, 2mn).",
+        "sin^2(theta) + cos^2(theta) = 1; sec^2(theta) - tan^2(theta) = 1; cosec^2(theta) - cot^2(theta) = 1.",
+        "If a*sin x + b*cos x = m and a*cos x - b*sin x = k, then k^2 + m^2 = a^2 + b^2.",
+        "If sec theta - tan theta = m => sec theta + tan theta = 1/m; if cosec theta + cot theta = p => cosec theta - cot theta = 1/p."
+      ],
+      "diagrams": []
+    },
+    {
+      "page": 2,
+      "source": 38,
+      "questions": [
+        {
+          "number": "Q3",
+          "exam": "SSC CGL MAINS 2025",
+          "question_en": "At what rate of interest will 15,625 amount to 19,683 in 1 1/2 years, compounded half-yearly?",
+          "question_hi": "₹15,625 की राशि 1 1/2 वर्ष में अर्धवार्षिक चक्रवृद्धि पर ₹19,683 बन जाती है। ब्याज की दर ज्ञात करें।",
+          "options": {
+            "A": "8%",
+            "B": "18%",
+            "C": "16%",
+            "D": "20%"
+          },
+          "handwritten_solution": "25^3 -> 27^3 => half-yearly rate = 2/25 = 8% => annual rate = 16% p.a."
+        },
+        {
+          "number": "Q4",
+          "exam": "SSC CGL MAINS 2025",
+          "question_en": "If the marks scored by the students in a class test are out of 50, find the median of the following data:",
+          "question_hi": "यदि कक्षा परीक्षा में विद्यार्थियों द्वारा प्राप्त अंक 50 में से हैं, तो निम्नलिखित आँकड़ों का माध्यिका ज्ञात कीजिए:",
+          "table": {
+            "class_intervals": [
+              "0-10",
+              "10-20",
+              "20-30",
+              "30-40",
+              "40-50"
+            ],
+            "frequencies": [
+              5,
+              8,
+              6,
+              6,
+              5
+            ],
+            "note": "OCR merged 0-10 & 10-20 rows; cf = 13 before 20-30 class, f = 6, h = 10, N/2 = 15"
+          },
+          "options": {
+            "A": "23.3",
+            "B": "38.9",
+            "C": "14.1",
+            "D": "18.8"
+          },
+          "handwritten_solution": "MEDIAN = l + ((n/2 - cf)/f)*h = 20 + (2/6)*10 = 23.33"
+        },
+        {
+          "number": "Q5",
+          "exam": "SSC CGL MAINS 2025",
+          "question_en": "Find the median of the following data. (Rounded off to 2 decimal places.)",
+          "question_hi": "निम्नलिखित आँकड़ों की माध्यिका ज्ञात कीजिए। (2 दशमलव स्थानों तक पूर्णांकित कीजिए।)",
+          "table": {
+            "class_intervals": [
+              "0-5",
+              "5-10",
+              "10-15",
+              "15-20",
+              "20-25",
+              "25-30",
+              "30-35"
+            ],
+            "frequencies": [
+              3,
+              5,
+              4,
+              2,
+              7,
+              6,
+              5
+            ],
+            "note": "n = 32, middle terms 16th & 17th; OCR omitted 10-15 frequency 4 (implied by cf=14)"
+          },
+          "options": {
+            "A": "21.43",
+            "B": "23.40",
+            "C": "20.53",
+            "D": "18.64"
+          },
+          "handwritten_solution": "20 + ((16 - 14)/7)*5 = 20 + 10/7 = 21.43"
+        }
+      ],
+      "formulas_and_notes": [
+        "A^t = B^t Concept: 10% p.a. yearly for 4 yrs => 10^4 -> 11^4; 25% p.a. half-yearly for 1.5 yrs (12.5%) => 8^3 -> 9^3; 16% p.a. quarterly for 1 yr (4%) => 25^4 -> 26^4."
+      ],
+      "diagrams": []
+    },
+    {
+      "page": 3,
+      "source": 39,
+      "questions": [
+        {
+          "number": "Q6",
+          "exam": "RRB NTPC 2026",
+          "question_en": "Calculate the median (rounded to two decimal places) from the following data: Total Frequency N = 80",
+          "question_hi": "निम्नलिखित आँकड़ों से माध्यिका की गणना कीजिए (दो दशमलव स्थानों तक पूर्णांकित)। कुल बारंबारता N = 80",
+          "table": {
+            "class_intervals": [
+              "0-10",
+              "10-30",
+              "30-60",
+              "60-80",
+              "80-90"
+            ],
+            "frequencies": [
+              9,
+              19,
+              34,
+              12,
+              6
+            ]
+          },
+          "options": {
+            "A": "40.59",
+            "B": "37.06",
+            "C": "33.14",
+            "D": "36.27"
+          },
+          "handwritten_solution": "30 + (12/34)*30 = 40.59"
+        },
+        {
+          "number": "Q7",
+          "exam": "SSC CGL MAINS 2025",
+          "question_en": "If 3x - ky + 8 = 0 and 9x - 18y + 20 = 0 have no solution, find k.",
+          "question_hi": "यदि दिए गए रैखिक समीकरणों 3x - ky + 8 = 0 और 9x - 18y + 20 = 0 का कोई हल नहीं है, तो k का मान ज्ञात कीजिए।",
+          "options": {
+            "A": "10",
+            "B": "6",
+            "C": "2",
+            "D": "9"
+          },
+          "handwritten_solution": "a1/a2 = b1/b2 != c1/c2 => 3/9 = -k/-18 => k = 6 (parallel lines)"
+        }
+      ],
+      "formulas_and_notes": [
+        "Median (grouped) = L + ((N/2 - CF)/f) * h",
+        "Median (n even) = ((n/2)th + (n/2 + 1)th) / 2; Median (n odd) = ((n+1)/2)th",
+        "Pair of linear equations: a1/a2 != b1/b2 (intersecting, unique), a1/a2 = b1/b2 = c1/c2 (coincident, infinite), a1/a2 = b1/b2 != c1/c2 (parallel, no solution)"
+      ],
+      "diagrams": [
+        {
+          "question_ref": "Linear Equations Table",
+          "description": "Graphical representations of intersecting, coincident, and parallel lines.",
+          "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 130' width='420' height='130'><g stroke='#333' stroke-width='1.5' fill='none'><line x1='20' y1='100' x2='110' y2='100'/><line x1='65' y1='15' x2='65' y2='110'/><line x1='165' y1='100' x2='255' y2='100'/><line x1='210' y1='15' x2='210' y2='110'/><line x1='310' y1='100' x2='400' y2='100'/><line x1='355' y1='15' x2='355' y2='110'/></g><g stroke-width='2'><line x1='30' y1='85' x2='100' y2='30' stroke='#1565C0'/><line x1='35' y1='35' x2='95' y2='85' stroke='#C62828'/><line x1='175' y1='85' x2='245' y2='30' stroke='#2E7D32'/><line x1='175' y1='85' x2='245' y2='30' stroke='#F57C00' stroke-dasharray='5,5'/><line x1='320' y1='75' x2='385' y2='25' stroke='#6A1B9A'/><line x1='330' y1='90' x2='395' y2='40' stroke='#6A1B9A'/></g><text x='24' y='122' font-family='sans-serif' font-size='11' fill='#222'>Intersecting (1 sol)</text><text x='166' y='122' font-family='sans-serif' font-size='11' fill='#222'>Coincident (∞ sol)</text><text x='320' y='122' font-family='sans-serif' font-size='11' fill='#222'>Parallel (No sol)</text></svg>"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "source": 40,
+      "questions": [
+        {
+          "number": "Q8",
+          "exam": "SSC CGL MAINS 2025",
+          "question_en": "The height of a pyramid is 8 m, and the base of the pyramid is a square whose diagonal is sqrt(512) m. Find the approximate volume of the pyramid.",
+          "question_hi": "एक पिरामिड की ऊँचाई 8 मीटर है और उसका आधार एक वर्ग है, जिसका विकर्ण sqrt(512) मीटर है। पिरामिड का अनुमानित आयतन ज्ञात कीजिए।",
+          "options": {
+            "A": "1092 m^3",
+            "B": "982 m^3",
+            "C": "683 m^3",
+            "D": "782 m^3"
+          },
+          "handwritten_solution": "a*sqrt(2) = sqrt(512) => a^2 = 256; V = (1/3)*256*8 = 2048/3 ≈ 682.66"
+        },
+        {
+          "number": "Q9",
+          "exam": "SSC SELECTION POST 2025",
+          "question_en": "A square pyramid has the ratio of its base area to the area of one lateral face as 2:1. Find the angle between a lateral face and the base.",
+          "question_hi": "एक वर्गाकार पिरामिड के आधार के क्षेत्रफल और एक पार्श्व फलक के क्षेत्रफल का अनुपात 2:1 है। पार्श्व फलक और आधार के बीच का कोण ज्ञात कीजिए।",
+          "options": {
+            "A": "30°",
+            "B": "45°",
+            "C": "60°",
+            "D": "75°"
+          },
+          "handwritten_solution": "a^2 / ((1/2)*a*l) = 2/1 => a/l = 1/1 => cos(theta) = (a/2)/l = 1/2 => theta = 60°"
+        }
+      ],
+      "formulas_and_notes": [
+        "Pyramid: LSA = (1/2) * Base perimeter * Slant height; TSA = LSA + Base area; Volume = (1/3) * Base area * h",
+        "Square pyramid: l^2 = h^2 + (a/2)^2; slant edge b^2 = h^2 + (a/sqrt(2))^2 = l^2 + (a/2)^2"
+      ],
+      "diagrams": [
+        {
+          "question_ref": "Q9 & Square Pyramid Formulas",
+          "description": "Square pyramid with height h, side a, slant height l, slant edge b, apothem a/2, half-diagonal a/√2, and dihedral angle θ = 60°.",
+          "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 280 220' width='280' height='220'><polygon points='140,20 40,170 165,195 240,155' fill='#B3E5FC' fill-opacity='0.35' stroke='#111' stroke-width='1.8'/><polygon points='40,170 165,195 240,155 115,135' fill='#81D4FA' fill-opacity='0.3' stroke='#111' stroke-width='1.2' stroke-dasharray='4,3'/><line x1='140' y1='20' x2='140' y2='165' stroke='#C62828' stroke-width='2'/><line x1='140' y1='165' x2='202' y2='175' stroke='#2E7D32' stroke-width='2'/><line x1='140' y1='20' x2='202' y2='175' stroke='#6A1B9A' stroke-width='2'/><text x='125' y='100' font-family='sans-serif' font-size='13' fill='#C62828'>h</text><text x='176' y='105' font-family='sans-serif' font-size='13' fill='#6A1B9A'>l</text><text x='204' y='92' font-family='sans-serif' font-size='13' fill='#2E7D32'>b</text><text x='92' y='198' font-family='sans-serif' font-size='13' fill='#222'>a</text><text x='164' y='168' font-family='sans-serif' font-size='11' fill='#2E7D32'>a/2</text><text x='184' y='172' font-family='sans-serif' font-size='11' fill='#6A1B9A'>θ=60°</text></svg>"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "source": 41,
+      "questions": [
+        {
+          "number": "Q10",
+          "exam": "SSC CGL MAINS 2025",
+          "question_en": "If x + 1/x = 2*sqrt(3), find x^3 + 1/x^3.",
+          "question_hi": "यदि x + 1/x = 2*sqrt(3), तो x^3 + 1/x^3 ज्ञात कीजिए।",
+          "options": {
+            "A": "18*sqrt(3)",
+            "B": "24*sqrt(3)",
+            "C": "6*sqrt(3)",
+            "D": "10*sqrt(3)"
+          },
+          "handwritten_solution": "n^3 - 3n = 24*sqrt(3) - 6*sqrt(3) = 18*sqrt(3)"
+        }
+      ],
+      "formulas_and_notes": [
+        "Hexagonal pyramid: LSA = 3al; TSA = LSA + 6*(sqrt(3)/4)*a^2; V = (1/3)*6*(sqrt(3)/4)*a^2*h; b^2 = h^2 + a^2 = l^2 + (a/2)^2; l^2 = h^2 + (3/4)*a^2",
+        "Equilateral triangle pyramid: LSA = (3/2)*a*l; TSA = LSA + (sqrt(3)/4)*a^2; V = (1/3)*(sqrt(3)/4)*a^2*h",
+        "Tetrahedron: slant height = (sqrt(3)/2)*a; height h = sqrt(2/3)*a",
+        "Algebra identities: x±1/x = n => x^2+1/x^2 = n^2∓2; x^3±1/x^3 = n^3∓3n; x∓1/x = sqrt(n^2∓4)"
+      ],
+      "diagrams": [
+        {
+          "question_ref": "Equilateral Triangle Pyramid / Tetrahedron",
+          "description": "Triangular pyramid with base side a, vertical height h, slant height l, slant edge b, and apothem/circumradius annotations.",
+          "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 220' width='240' height='220'><polygon points='120,20 35,175 155,195' fill='#B2DFDB' fill-opacity='0.45' stroke='#111' stroke-width='1.8'/><polygon points='120,20 155,195 205,155' fill='#80CBC4' fill-opacity='0.4' stroke='#111' stroke-width='1.8'/><line x1='35' y1='175' x2='205' y2='155' stroke='#111' stroke-width='1.3' stroke-dasharray='4,3'/><line x1='120' y1='20' x2='115' y2='170' stroke='#C62828' stroke-width='2'/><line x1='120' y1='20' x2='180' y2='175' stroke='#222' stroke-width='1.8'/><text x='100' y='105' font-family='sans-serif' font-size='13' fill='#C62828'>h</text><text x='160' y='100' font-family='sans-serif' font-size='13' fill='#111'>l</text><text x='178' y='72' font-family='sans-serif' font-size='13' fill='#C62828'>b</text><text x='85' y='198' font-family='sans-serif' font-size='13' fill='#222'>a</text></svg>"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "source": 42,
+      "questions": [
+        {
+          "number": "Q11",
+          "exam": "SSC CGL MAINS 2025",
+          "question_en": "The diagonals of three faces of a rectangular parallelepiped that meet at a single corner measure sqrt(5) cm, sqrt(10) cm, and sqrt(13) cm. What is the volume of this parallelepiped?",
+          "question_hi": "एक आयताकार समांतर चतुर्भुज के तीन फलकों के विकर्ण, जो एक ही कोने पर मिलते हैं, क्रमशः sqrt(5) सेमी, sqrt(10) सेमी और sqrt(13) सेमी हैं। इस समांतर चतुर्भुज का आयतन क्या है?",
+          "options": {
+            "A": "6 cm^3",
+            "B": "24 cm^3",
+            "C": "18 cm^3",
+            "D": "12 cm^3"
+          },
+          "handwritten_solution": "l^2+b^2=5, b^2+h^2=10, h^2+l^2=13 => l=2, b=1, h=3 => V = 1*2*3 = 6 cm^3"
+        }
+      ],
+      "formulas_and_notes": [
+        "Higher powers: x^5 + 1/x^5 = (x^3+1/x^3)(x^2+1/x^2) - (x+1/x); x^7 + 1/x^7 = (x^3+1/x^3)(x^4+1/x^4) - (x+1/x)",
+        "Prism: LSA = Base perimeter * h; TSA = LSA + 2*(Base area); Volume = Base area * h",
+        "Formulas listed for Equilateral Triangle, Square, Hexagon, Trapezium, Combined Figure, and Multi-section Prisms"
+      ],
+      "diagrams": []
+    },
+    {
+      "page": 7,
+      "source": 43,
+      "questions": [
+        {
+          "number": "Q12",
+          "exam": "SSC CGL MAINS 2025",
+          "question_en": "The base of a right prism is an isosceles trapezium with parallel sides measuring 10 cm and 20 cm, and non-parallel sides measuring 13 cm each. The volume of the prism is 3240 cm^3. What is the total surface area of the prism?",
+          "question_hi": "एक समकोण प्रिज्म का आधार एक समद्विबाहु समलंब चतुर्भुज है, जिसकी समांतर भुजाओं की लंबाई 10 सेमी और 20 सेमी तथा असमानांतर भुजाओं की लंबाई 13 सेमी प्रत्येक है। प्रिज्म का आयतन 3240 सेमी^3 है। प्रिज्म का कुल पृष्ठीय क्षेत्रफल क्या है?",
+          "options": {
+            "A": "2120 cm^2",
+            "B": "1368 cm^2",
+            "C": "1940 cm^2",
+            "D": "1620 cm^2"
+          },
+          "handwritten_solution": "Base area = (1/2)*30*12 = 180; h = 3240/180 = 18; TSA = 56*18 + 2*180 = 1368"
+        },
+        {
+          "number": "Q13",
+          "exam": "SSC CGL MAINS 2025",
+          "question_en": "A sphere of radius 21 cm is cut into 8 identical pieces by making three mutually perpendicular cuts through its center (one along each axis). Find the total surface area of each piece in cm^2.",
+          "question_hi": "21 सेमी त्रिज्या वाले एक गोले को उसके केंद्र से होकर तीन परस्पर लंबवत कट लगाकर (प्रत्येक अक्ष पर एक-एक) 8 समान टुकड़ों में काटा जाता है। प्रत्येक टुकड़े का कुल पृष्ठीय क्षेत्रफल सेमी^2 में ज्ञात कीजिए।",
+          "options": {
+            "A": "551.25 pi cm^2",
+            "B": "450.75 pi cm^2",
+            "C": "560 pi cm^2",
+            "D": "625.25 pi cm^2"
+          },
+          "handwritten_solution": "TSA of 8 pieces = 4*pi*r^2 + 3*2*pi*r^2 = 10*pi*r^2 = 4410*pi; each piece = 4410*pi / 8 = 551.25*pi cm^2"
+        }
+      ],
+      "formulas_and_notes": [
+        "Each central plane cut on a sphere increases total surface area by 2*pi*r^2.",
+        "Minimum cuts for cube into n equal parts: 8 (2x2x2 -> 3 cuts), 16 (2x2x4 -> 5 cuts), 64 (4x4x4 -> 9 cuts), 100 (5x5x4 -> 11 cuts).",
+        "Midpoint section cuts on cuboid add 2lb, 2hl, 2bh => TSA of all new pieces = 4(lb + bh + hl)."
+      ],
+      "diagrams": [
+        {
+          "question_ref": "Q12 (Base Trapezium)",
+          "description": "Isosceles trapezium with parallel sides 10 cm and 20 cm, non-parallel sides 13 cm each, height 12 cm, and side projections 5 cm each.",
+          "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 260 150' width='260' height='150'><polygon points='75,30 185,30 235,120 25,120' fill='#E8F5E9' stroke='#2E7D32' stroke-width='2'/><line x1='75' y1='30' x2='75' y2='120' stroke='#C2185B' stroke-width='1.5' stroke-dasharray='4,3'/><line x1='185' y1='30' x2='185' y2='120' stroke='#C2185B' stroke-width='1.5' stroke-dasharray='4,3'/><text x='122' y='22' font-family='sans-serif' font-size='13' fill='#222'>10</text><text x='122' y='138' font-family='sans-serif' font-size='13' fill='#222'>10</text><text x='46' y='138' font-family='sans-serif' font-size='13' fill='#222'>5</text><text x='206' y='138' font-family='sans-serif' font-size='13' fill='#222'>5</text><text x='32' y='74' font-family='sans-serif' font-size='13' fill='#222'>13</text><text x='216' y='74' font-family='sans-serif' font-size='13' fill='#222'>13</text><text x='80' y='80' font-family='sans-serif' font-size='13' fill='#C2185B'>12</text></svg>"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "source": 44,
+      "questions": [
+        {
+          "number": "Q14",
+          "exam": "SSC CGL MAINS 2025",
+          "question_en": "The marks obtained by 9 students in a test are: 5, 8, 7, 9, 6, 7, 8, 7, 10 (OCR: 6,6). Determine: (i) Mode of the marks, (ii) Number of students scoring above average.",
+          "question_hi": "9 विद्यार्थियों द्वारा परीक्षा में प्राप्त अंक हैं: 5, 8, 7, 9, 6, 7, 8, 7, 10। निर्धारित कीजिए: (i) अंकों का बहुलक (ii) औसत से अधिक अंक प्राप्त करने वाले विद्यार्थियों की संख्या।",
+          "options": {
+            "A": "Mode = 8, Number of students scoring above average = 4",
+            "B": "Mode = 7, Number of students scoring above average = 4",
+            "C": "Mode = 8, Number of students scoring above average = 3",
+            "D": "Mode = 7, Number of students scoring above average = 3"
+          },
+          "handwritten_solution": "Avg = 67/9 = 7.4; Mode = 7; scores > 7.4 are 8, 9, 8, 10 (4 students)"
+        },
+        {
+          "number": "Q15",
+          "exam": "SSC CGL MAINS 2025",
+          "question_en": "The base of a right pyramid is an equilateral triangle with side 10 cm, and its vertical height is 24 cm. Find the volume (in cm^3) of the pyramid.",
+          "question_hi": "एक समकोण पिरामिड का आधार 10 सेमी भुजा वाला एक समबाहु त्रिभुज है तथा इसकी ऊर्ध्वाधर ऊँचाई 24 सेमी है। पिरामिड का आयतन ज्ञात कीजिए।",
+          "options": {
+            "A": "200*sqrt(3) cm^3",
+            "B": "400*sqrt(3) cm^3",
+            "C": "150*sqrt(3) cm^3",
+            "D": "100*sqrt(3) cm^3"
+          },
+          "handwritten_solution": "(1/3) * (sqrt(3)/4) * 100 * 24 = 200*sqrt(3)"
+        },
+        {
+          "number": "Q16",
+          "exam": "SSC CGL MAINS 2025",
+          "question_en": "Simplify: (tan^2(theta) - sin^2(theta)) / (2 + tan^2(theta) + cot^2(theta))",
+          "question_hi": "सरलीकृत कीजिए: (tan^2(theta) - sin^2(theta)) / (2 + tan^2(theta) + cot^2(theta))",
+          "options": {
+            "A": "sin^6(theta)",
+            "B": "sin^2(theta)",
+            "C": "cos^2(theta)",
+            "D": "sec^6(theta)"
+          },
+          "handwritten_solution": "sin^6(theta)"
+        }
+      ],
+      "formulas_and_notes": [
+        "Mode = l + ((f1 - f0)/(2*f1 - f0 - f2)) * h"
+      ],
+      "diagrams": []
+    },
+    {
+      "page": 9,
+      "source": 45,
+      "questions": [
+        {
+          "number": "Q17",
+          "exam": "SSC CGL MAINS 2025",
+          "question_en": "In triangle PQR, angle R = 62°. The perpendicular bisector of PQ at S meets QR at T. If angle TPR = 38°, find angle PQR.",
+          "question_hi": "∆PQR में, ∠R = 62°। PQ का लंब समद्विभाजक बिंदु S पर है और यह QR को बिंदु T पर मिलता है। यदि ∠TPR = 38°, तो ∠PQR ज्ञात कीजिए।",
+          "options": {
+            "A": "60°",
+            "B": "40°",
+            "C": "35°",
+            "D": "80°"
+          },
+          "handwritten_solution": "angle PTR = 180 - (38 + 62) = 80°; since PT = QT, 2x = 80° => x = 40°"
+        },
+        {
+          "number": "Q18",
+          "exam": "SSC CGL MAINS 2025",
+          "question_en": "Find the approximate value of (0.1667 * 0.8333 * 0.333333) / (0.2222 * 0.6667 * 0.1250)",
+          "question_hi": "लगभग मान ज्ञात कीजिए: (0.1667 * 0.8333 * 0.33333) / (0.2222 * 0.6667 * 0.125)",
+          "options": {
+            "A": "0.25",
+            "B": "0.5",
+            "C": "2.5",
+            "D": "4.5"
+          },
+          "handwritten_solution": "(1/6 * 5/6 * 1/3) / (2/9 * 2/3 * 1/8) = 2.5"
+        },
+        {
+          "number": "Q19",
+          "exam": "SSC CGL MAINS 2025",
+          "question_en": "In a right-angled triangle ABC, the angle at B is 90°. If AB = 6 cm and BC = 8 cm, what is the distance between the centroid (G) and the orthocentre (H)?",
+          "question_hi": "एक समकोण त्रिभुज ABC में, कोण B का मान 90° है। यदि AB = 6 cm और BC = 8 cm, तो केंद्रक (G) और लंबकेंद्र (H) के बीच की दूरी क्या है?",
+          "options": {
+            "A": "8 cm",
+            "B": "5 cm",
+            "C": "10/3 cm",
+            "D": "20/3 cm"
+          },
+          "handwritten_solution": "Hypotenuse AC = 10 => R = 5; HG = (2/3)*R = 10/3 cm"
+        }
+      ],
+      "formulas_and_notes": [
+        "Fraction-to-percentage reference table (1/1 to 1/25, multiples of 1/3, 1/5, 1/7, 1/8, 1/9, 1/11) and combination examples (266.67% = 8/3, 359.09% = 79/22, 544.44% = 49/9)"
+      ],
+      "diagrams": [
+        {
+          "question_ref": "Q17",
+          "description": "Triangle PQR with perpendicular bisector ST of PQ meeting QR at T, angle R = 62°, angle TPR = 38°, angle PTR = 80°, angle Q = angle TPQ = 40°.",
+          "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 200' width='320' height='200'><polygon points='150,20 30,170 290,170' stroke='#111' stroke-width='2' fill='none'/><line x1='150' y1='20' x2='155' y2='170' stroke='#C2185B' stroke-width='2'/><line x1='45' y1='65' x2='185' y2='185' stroke='#2E7D32' stroke-width='2'/><text x='145' y='15' font-family='sans-serif' font-size='13' fill='#1A237E'>P</text><text x='16' y='175' font-family='sans-serif' font-size='13' fill='#1A237E'>Q</text><text x='295' y='175' font-family='sans-serif' font-size='13' fill='#1A237E'>R</text><text x='64' y='96' font-family='sans-serif' font-size='13' fill='#1A237E'>S</text><text x='158' y='188' font-family='sans-serif' font-size='13' fill='#1A237E'>T</text><text x='122' y='62' font-family='sans-serif' font-size='12' fill='#1A237E'>40°</text><text x='158' y='62' font-family='sans-serif' font-size='12' fill='#1A237E'>38°</text><text x='86' y='162' font-family='sans-serif' font-size='12' fill='#1A237E'>40°</text><text x='166' y='154' font-family='sans-serif' font-size='12' fill='#1A237E'>80°</text><text x='246' y='160' font-family='sans-serif' font-size='12' fill='#1A237E'>62°</text></svg>"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "source": 46,
+      "questions": [
+        {
+          "number": "Q20",
+          "exam": "SSC CGL MAINS 2025",
+          "question_en": "If a chord of a circle subtends an angle of 60° at the circumference of the circle, then what is the ratio of the radius of the circle and the length of the chord, respectively?",
+          "question_hi": "यदि किसी वृत्त की एक जीवा परिधि पर 60° का कोण बनाती है, तो वृत्त की त्रिज्या और जीवा की लंबाई का अनुपात क्रमशः क्या होगा?",
+          "options": {
+            "A": "1:2",
+            "B": "2:5",
+            "C": "1:sqrt(3)",
+            "D": "3:4"
+          },
+          "handwritten_solution": "c / sin(120°) = r / sin(30°) => r/c = 1/sqrt(3)"
+        }
+      ],
+      "formulas_and_notes": [
+        "Triangle centers: Incenter (r = Area/s, right = (P+B-H)/2), Circumcenter (R = abc/4A, right = H/2), Orthocenter, Centroid (Euler line), Distance I-O = sqrt(R^2 - 2Rr)",
+        "1/r = 1/h1 + 1/h2 + 1/h3",
+        "Extended Sine Rule: a/sinA = b/sinB = c/sinC = 2R",
+        "Cosine Rule: cos A = (b^2 + c^2 - a^2) / (2bc)"
+      ],
+      "diagrams": [
+        {
+          "question_ref": "Q20",
+          "description": "Circle with chord c subtending 60° at circumference and 120° at center, forming an isosceles triangle with two radii r and base angles 30°.",
+          "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 240' width='240' height='240'><circle cx='120' cy='120' r='92' stroke='#111' stroke-width='2' fill='none'/><polygon points='120,28 48,176 192,176' stroke='#111' stroke-width='2' fill='none'/><line x1='120' y1='120' x2='48' y2='176' stroke='#C2185B' stroke-width='2'/><line x1='120' y1='120' x2='192' y2='176' stroke='#111' stroke-width='2'/><text x='110' y='64' font-family='sans-serif' font-size='13' fill='#1A237E'>60°</text><text x='108' y='142' font-family='sans-serif' font-size='13' fill='#1A237E'>120°</text><text x='64' y='170' font-family='sans-serif' font-size='12' fill='#1A237E'>30°</text><text x='160' y='170' font-family='sans-serif' font-size='12' fill='#1A237E'>30°</text><text x='74' y='144' font-family='sans-serif' font-size='13' fill='#C2185B'>r</text><text x='116' y='194' font-family='sans-serif' font-size='13' fill='#C2185B'>c</text></svg>"
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "source": 47,
+      "questions": [
+        {
+          "number": "Q21",
+          "exam": "SSC CGL MAINS 2025",
+          "question_en": "How many integers from 1 to 100 have exactly 3 divisors?",
+          "question_hi": "1 से 100 के बीच कितनी पूर्णांक संख्याओं के ठीक 3 भाजक होते हैं?",
+          "options": {
+            "A": "4",
+            "B": "2",
+            "C": "8",
+            "D": "6"
+          },
+          "handwritten_solution": "(Prime)^2 => 4, 9, 25, 49 => 4 integers"
+        },
+        {
+          "number": "Q22",
+          "exam": "SSC CGL MAINS 2025",
+          "question_en": "A number is chosen at random from the set {1, 2, 3, ..., 120}. What is the probability that the number chosen is divisible by 6 or 8 but not divisible by 24?",
+          "question_hi": "समुच्चय {1, 2, 3, ..., 120} में से एक संख्या यादृच्छिक रूप से चुनी जाती है। इसकी प्रायिकता ज्ञात कीजिए कि चुनी गई संख्या 6 या 8 से विभाज्य हो, लेकिन 24 से विभाज्य न हो।",
+          "options": {
+            "A": "23/120",
+            "B": "25/120",
+            "C": "21/120",
+            "D": "19/120"
+          },
+          "handwritten_solution": "Multiples of 6: 20, of 8: 15, of 24: 5 => 20 + 15 - 2*5 = 25 => 25/120"
+        },
+        {
+          "number": "Q23",
+          "exam": "SSC CGL MAINS 2025",
+          "question_en": "In an equilateral triangle, the circumcentre coincides with which of the following?",
+          "question_hi": "समबाहु त्रिभुज में परिकेंद्र निम्नलिखित में से किसके साथ संपाती होता है?",
+          "options": {
+            "A": "One of the vertices",
+            "B": "The midpoint of one of its sides",
+            "C": "A point outside the triangle",
+            "D": "The centroid of the triangle"
+          },
+          "handwritten_solution": "The centroid of the triangle"
+        }
+      ],
+      "formulas_and_notes": [
+        "Number of factors example (120 = 2^3 * 3^1 * 5^1): total = 4*2*2 = 16, even = 3*2*2 = 12, odd = 2*2 = 4, prime factors = 5",
+        "Sum of all factors: (2^0+2^1+2^2+2^3)(3^0+3^1)(5^0+5^1)"
+      ],
+      "diagrams": []
+    },
+    {
+      "page": 12,
+      "source": 48,
+      "questions": [
+        {
+          "number": "Q24",
+          "exam": "SSC CGL MAINS 2025",
+          "question_en": "If the mode of the data set (a, a+2, a+4, a+6, a+6, a+6, a+8) is 26, find a.",
+          "question_hi": "यदि आँकड़ों के समुच्चय (a, a+2, a+4, a+6, a+6, a+6, a+8) का बहुलक 26 है, तो a ज्ञात कीजिए।",
+          "options": {
+            "A": "10",
+            "B": "20",
+            "C": "40",
+            "D": "30"
+          },
+          "handwritten_solution": "a + 6 = 26 => a = 20"
+        },
+        {
+          "number": "Q25",
+          "exam": "SSC CGL MAINS 2025",
+          "question_en": "The given table shows the number of people in different age groups. Find the mean age of the given number of people.",
+          "question_hi": "दी गई सारणी विभिन्न आयु वर्गों में लोगों की संख्या दर्शाती है। दिए गए लोगों की औसत आयु ज्ञात कीजिए।",
+          "table": {
+            "class_intervals": [
+              "25-29",
+              "30-34",
+              "35-39",
+              "40-44",
+              "45-49",
+              "50-54",
+              "55-59"
+            ],
+            "frequencies": [
+              10,
+              12,
+              8,
+              5,
+              15,
+              10,
+              15
+            ],
+            "total_frequency": 75
+          },
+          "options": {
+            "A": "32.4 years",
+            "B": "43.2 years",
+            "C": "38.6 years",
+            "D": "54.2 years"
+          },
+          "handwritten_solution": "Mean = sum(f*x) / sum(f)"
+        }
+      ],
+      "formulas_and_notes": [
+        "Median = l + ((n/2 - cf)/f)*h",
+        "Mode = l + ((f1 - f0)/(2*f1 - f0 - f2))*h",
+        "Empirical formula: Mode = 3*Median - 2*Mean",
+        "For arithmetic progression / symmetric continuous data: Mean = Median = middle term"
+      ],
+      "diagrams": []
+    }
+  ]
+}

@@ -1,0 +1,690 @@
+{
+  "document": {
+    "file_name": "1798019695.pdf",
+    "series": "MATHS GRIND SERIES",
+    "type": "Class Notes",
+    "lecture": "LECTURE-2",
+    "brand": "MATHS MANIA",
+    "total_pages": 12,
+    "notes": [
+      "Complete conversion preserving all English and Hindi questions, options, exam tags, formulas, tables, handwritten annotations, and inline SVG diagrams.",
+      "Handwritten OCR contains minor scan/symbol artifacts; original values and cleaned readings are both preserved where relevant."
+    ]
+  },
+  "pages": [
+    {
+      "page": 1,
+      "source": 25,
+      "questions": [
+        {
+          "number": "Q1",
+          "exam": "SSC CGL MAINS 2024",
+          "question_en": "Find the value of Y if X - 2Y + 2Z = 16, X - Y + Z = 9 and 2X - 3Y - Z = 9.",
+          "question_hi": "यदि X - 2Y + 2Z = 16, X - Y + Z = 9 और 2X - 3Y - Z = 9 है, तो Y का मान ज्ञात कीजिए।",
+          "options": {
+            "A": "2",
+            "B": "-3",
+            "C": "-4",
+            "D": "4"
+          },
+          "handwritten_solution": "2x - 3y + 3z = 25; 4z = 16 => z = 4; x - 2y = 8; x - y = 5 => -y = 3 => y = -3"
+        },
+        {
+          "number": "Q2",
+          "exam": "SSC CGL MAINS 2024",
+          "question_en": "Let ABC be a right-angled triangle with a right angle at B. If tan A = sqrt(3) then find the value of sin A cos C + cos A sin C and cos A cos C - sin A sin C.",
+          "question_hi": "मान लीजिए ABC एक समकोण त्रिभुज है, जिसमें B पर समकोण है। यदि tan A = sqrt(3) है, तो sin A cos C + cos A sin C और cos A cos C - sin A sin C का मान ज्ञात कीजिए।",
+          "options": {
+            "A": "sqrt(3)/2, 1/2",
+            "B": "sqrt(3)/2, sqrt(3)/2",
+            "C": "1/2, 1/2",
+            "D": "1, 0"
+          },
+          "handwritten_solution": "tan A = tan 60° => A = 60°, B = 90°, C = 30°; sin(A+C) = 1; cos(A+C) = cos 90° = 0"
+        },
+        {
+          "number": "Q3",
+          "exam": "SSC CGL MAINS 2024",
+          "question_en": "Find the simple interest (in ₹) on 2000 at 6.5% per annum rate of interest for the period from 14 February 2023 to 28 April 2023.",
+          "question_hi": "14 फरवरी 2023 से 28 अप्रैल 2023 तक की अवधि के लिए ₹2000 पर 6.5% वार्षिक ब्याज दर से साधारण ब्याज (₹ में) ज्ञात कीजिए।",
+          "options": {
+            "A": "24",
+            "B": "27",
+            "C": "26",
+            "D": "25"
+          },
+          "handwritten_solution": "Days = 14 + 31 + 28 = 73 days; 2000 * (6.5/100) * (73/365) = 26"
+        }
+      ],
+      "formulas_and_notes": [
+        "sin(A+B) = sinA cosB + cosA sinB",
+        "sin(A-B) = sinA cosB - cosA sinB",
+        "cos(A+B) = cosA cosB - sinA sinB",
+        "cos(A-B) = cosA cosB + sinA sinB",
+        "tan(A+B) = (tanA + tanB) / (1 - tanA tanB)",
+        "tan(A-B) = (tanA - tanB) / (1 + tanA tanB)"
+      ],
+      "diagrams": []
+    },
+    {
+      "page": 2,
+      "source": 26,
+      "questions": [
+        {
+          "number": "Q4",
+          "exam": "SSC CGL MAINS 2024",
+          "question_en": "Let A and B be two players who are playing the game to hit the target. The probabilities of hitting the target by A and B are 2/3 and 3/4, respectively. What is the probability that exactly one of them hits the target?",
+          "question_hi": "मान लीजिए A और B दो खिलाड़ी हैं, जो लक्ष्य पर निशाना लगाने का खेल खेल रहे हैं। A और B द्वारा लक्ष्य पर निशाना लगाने की प्रायिकताएँ क्रमशः 2/3 और 3/4 हैं। उनमें से किसी एक द्वारा ही लक्ष्य पर निशाना लगाने की प्रायिकता क्या है?",
+          "options": {
+            "A": "7/12",
+            "B": "1/4",
+            "C": "1/12",
+            "D": "5/12"
+          },
+          "handwritten_solution": "A hit B miss + A miss B hit = (2/3)*(1/4) + (1/3)*(3/4) = 5/12"
+        },
+        {
+          "number": "Q5",
+          "exam": "SSC CGL MAINS 2024",
+          "question_en": "If tan(x + y) tan(x - y) = 1, then tan x = ?",
+          "question_hi": "यदि tan(x + y) tan(x - y) = 1, तो tan x = ?",
+          "options": {
+            "A": "sqrt(3)",
+            "B": "1/sqrt(3)",
+            "C": "1",
+            "D": "1/(2*sqrt(3))"
+          },
+          "handwritten_solution": "(x+y) + (x-y) = 90° => 2x = 90° => x = 45° => tan 45° = 1"
+        },
+        {
+          "number": "Q6",
+          "exam": "SSC CGL MAINS 2024",
+          "question_en": "Find the median of the following data.",
+          "question_hi": "निम्नलिखित आँकड़ों की माध्यिका ज्ञात कीजिए।",
+          "table": {
+            "class_intervals": [
+              "0-20",
+              "20-40",
+              "40-60",
+              "60-80",
+              "80-100"
+            ],
+            "frequencies": [
+              9,
+              16,
+              24,
+              15,
+              4
+            ]
+          },
+          "options": {
+            "A": "55",
+            "B": "58",
+            "C": "47.5",
+            "D": "50"
+          },
+          "handwritten_solution": "Sum f = 68; cf before 40-60 is 25; 40 + ((34 - 25)/24) * 20 = 40 + 7.5 = 47.5"
+        },
+        {
+          "number": "Q7",
+          "exam": "SSC CGL MAINS 2024",
+          "question_en": "Find the median of the following data. (Rounded off to 2 decimal places.)",
+          "question_hi": "निम्नलिखित आँकड़ों का माध्यिका ज्ञात कीजिए। (दो दशमलव स्थान तक पूर्णांकित कीजिए।)",
+          "table": {
+            "class_intervals": [
+              "0-5",
+              "5-10",
+              "10-15",
+              "15-20",
+              "20-25",
+              "25-30",
+              "30-35"
+            ],
+            "frequencies": [
+              3,
+              5,
+              4,
+              2,
+              7,
+              6,
+              5
+            ],
+            "note": "cf = 14 before 20-25, n = 32"
+          },
+          "handwritten_solution": "Continued on page 3"
+        }
+      ],
+      "formulas_and_notes": [
+        "Median (n odd) = ((n+1)/2)th term",
+        "Median (n even) = ((n/2)th + (n/2 + 1)th) / 2",
+        "Grouped median = l + ((n/2 - cf)/f) * h"
+      ],
+      "diagrams": []
+    },
+    {
+      "page": 3,
+      "source": 27,
+      "questions": [
+        {
+          "number": "Q7 (cont.)",
+          "exam": "SSC CGL MAINS 2024",
+          "options": {
+            "A": "21.43",
+            "B": "23.40",
+            "C": "20.53",
+            "D": "18.64"
+          },
+          "handwritten_solution": "20 + ((16 - 14)/7) * 5 = 20 + 10/7 ≈ 21.43"
+        },
+        {
+          "number": "Q8",
+          "exam": "SSC CGL MAINS 2024",
+          "question_en": "The ages of some students are given in years as 12, 13, 16, 18, 14, 19, 13, 17, 15 and 11. The median age (in years) of the students is:",
+          "question_hi": "कुछ छात्रों की आयु वर्ष में 12, 13, 16, 18, 14, 19, 13, 17, 15 और 11 के रूप में दी गई है। छात्रों की माध्यिका आयु (वर्ष में) कितनी है?",
+          "options": {
+            "A": "13.5",
+            "B": "14",
+            "C": "15",
+            "D": "14.5"
+          },
+          "handwritten_solution": "Sorted: 11, 12, 13, 13, 14, 15, 16, 17, 18, 19 => (14+15)/2 = 14.5"
+        },
+        {
+          "number": "Q9",
+          "exam": "SSC CGL MAINS 2024",
+          "question_en": "Using the empirical formula, calculate the mode for the following data: 17, 20, 21, 18, 25, 28, 24, 22, 16, 24, 25, 24.",
+          "question_hi": "मूलानुपाती सूत्र का उपयोग करके निम्नलिखित आँकड़ों का बहुलक ज्ञात कीजिए: 17, 20, 21, 18, 25, 28, 24, 22, 16, 24, 25, 24",
+          "options": {
+            "A": "25.8",
+            "B": "32",
+            "C": "25",
+            "D": "30.6"
+          },
+          "handwritten_solution": "Mean = 264/12 = 22; Median = 23; Mode = 3*23 - 2*22 = 69 - 44 = 25"
+        }
+      ],
+      "formulas_and_notes": [
+        "Median (grouped) = L + ((N/2 - CF)/f) * h",
+        "Mode = l + ((f1 - f0)/(2*f1 - f0 - f2)) * h"
+      ],
+      "diagrams": []
+    },
+    {
+      "page": 4,
+      "source": 28,
+      "questions": [
+        {
+          "number": "Q10",
+          "exam": "SSC CGL MAINS 2024",
+          "question_en": "ABC is inscribed in a circle with centre O. If AB = 21 cm, BC = 20 cm and AC = 29 cm, then what is the length of the circumradius of the triangle?",
+          "question_hi": "केंद्र O वाले वृत्त में ∆ABC अंतः लिखित है। यदि AB = 21 cm, BC = 20 cm और AC = 29 cm है, तो त्रिभुज की परित्रिज्या (circumradius) की लंबाई कितनी है?",
+          "options": {
+            "A": "32.5 cm",
+            "B": "13.5 cm",
+            "C": "21.5 cm",
+            "D": "14.5 cm"
+          },
+          "handwritten_solution": "Right-angled triangle (20, 21, 29); R = H/2 = 29/2 = 14.5 cm"
+        },
+        {
+          "number": "Q11",
+          "exam": "SSC CGL MAINS 2024",
+          "question_en": "The average of the first 91 even numbers is:",
+          "question_hi": "प्रथम 91 सम संख्याओं का औसत कितना है?",
+          "options": {
+            "A": "92",
+            "B": "90",
+            "C": "91",
+            "D": "93"
+          },
+          "handwritten_solution": "n + 1 = 91 + 1 = 92"
+        },
+        {
+          "number": "Q12",
+          "exam": "SSC CGL MAINS 2024",
+          "question_en": "If (sec theta - tan theta) / (sec theta + tan theta) = 1/9 and theta lies in the first quadrant, then find the value of (sin theta - tan^2 theta) / (sin theta + tan^2 theta).",
+          "question_hi": "यदि (sec theta - tan theta) / (sec theta + tan theta) = 1/9 है, और प्रथम चतुर्थांश में है, तो (sin theta - tan^2 theta) / (sin theta + tan^2 theta) का मान ज्ञात कीजिए।",
+          "options": {
+            "A": "-13/27",
+            "B": "-11/29",
+            "C": "13/27",
+            "D": "11/29"
+          },
+          "handwritten_solution": "(sec - tan)^2 = 1/9 => sec - tan = 1/3, sec + tan = 3 => sec = 5/3, p = 4 => (4/5 - 16/9) / (4/5 + 16/9) = -44/116 = -11/29"
+        }
+      ],
+      "formulas_and_notes": [
+        "Empirical formula: Mode = 3*Median - 2*Mean",
+        "Incenter: always inside; Inradius r = Area/Semi-perimeter; Equilateral = a/(2*sqrt(3)); Right = (P+B-H)/2",
+        "Circumcenter: acute (inside), obtuse (outside), right (midpoint of hypotenuse); R = abc/(4*Area); Equilateral = a/sqrt(3); Right = H/2",
+        "Averages: first n even = n+1; first n odd = n; first n natural = (n+1)/2; first n whole = (n-1)/2"
+      ],
+      "diagrams": [
+        {
+          "question_ref": "Q10",
+          "description": "Right-angled triangle ABC inscribed in a circle with hypotenuse AC = 29, AB = 21, BC = 20, circumcenter O at midpoint of AC, AO = BO = CO = R = 14.5 cm.",
+          "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 260 220' width='260' height='220'><circle cx='130' cy='110' r='82' stroke='#2E7D32' stroke-width='2' fill='none'/><polygon points='72,168 188,168 188,52' stroke='#1A237E' stroke-width='2' fill='none'/><line x1='130' y1='110' x2='188' y2='168' stroke='#C2185B' stroke-width='1.5' stroke-dasharray='4,3'/><text x='56' y='182' font-family='sans-serif' font-size='14' fill='#222'>A</text><text x='194' y='182' font-family='sans-serif' font-size='14' fill='#222'>B</text><text x='194' y='48' font-family='sans-serif' font-size='14' fill='#222'>C</text><text x='112' y='106' font-family='sans-serif' font-size='13' fill='#C2185B'>O (R=14.5)</text><text x='120' y='186' font-family='sans-serif' font-size='13' fill='#222'>21</text><text x='196' y='115' font-family='sans-serif' font-size='13' fill='#222'>20</text><text x='100' y='125' font-family='sans-serif' font-size='13' fill='#222'>29</text></svg>"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "source": 29,
+      "questions": [
+        {
+          "number": "Q13",
+          "exam": "SSC CGL MAINS 2024",
+          "question_en": "If the areas of two similar triangles are in the ratio 121:225, what would be the ratio of the corresponding sides?",
+          "question_hi": "यदि दो समरूप त्रिभुजों के क्षेत्रफलों का अनुपात 121:225 है, तो उनकी संगत भुजाओं का अनुपात क्या होगा?",
+          "options": {
+            "A": "9:11",
+            "B": "11:15",
+            "C": "15:13",
+            "D": "11:13"
+          },
+          "handwritten_solution": "sqrt(121) : sqrt(225) = 11:15"
+        },
+        {
+          "number": "Q14",
+          "exam": "SSC CGL MAINS 2024",
+          "question_en": "Anil and Beena are friends, and the difference between their ages is 5 years. Anil's father Dinesh is three times as old as Anil, and Beena is twice as old as her sister Charu. The ages of Dinesh and Charu differ by 45 years. If Beena is older than Anil, then find the sum of the present ages of both Dinesh and Charu.",
+          "question_hi": "अनिल और बीना दोस्त हैं और उनकी उम्र में 5 साल का अंतर है। अनिल के पिता दिनेश की उम्र अनिल से तीन गुनी है और बीना की उम्र उसकी बहन चारू से दोगुनी है। दिनेश और चारू की उम्र में 45 साल का अंतर है। यदि बीना, अनिल से बड़ी है, तो दिनेश और चारू दोनों की वर्तमान उम्र का योग ज्ञात कीजिए।",
+          "options": {
+            "A": "78 years",
+            "B": "69 years",
+            "C": "91 years",
+            "D": "100 years"
+          },
+          "handwritten_solution": "Anil=x, Dinesh=3x, Beena=x+5, Charu=(x+5)/2; 5x-5=90 => x=19; 57+12=69"
+        },
+        {
+          "number": "Q15",
+          "exam": "SSC CGL MAINS 2024",
+          "question_en": "On a 2200 m long circular track, Sarita and Kavita drove their cycles from the same point but in opposite directions with speeds of 20 km/hr and 16 km/hr, respectively. After how much time will they meet again for the first time?",
+          "question_hi": "2200 मीटर लंबे वृत्ताकार ट्रैक पर सरिता और कविता ने एक ही बिंदु से विपरीत दिशाओं में क्रमशः 20 km/hr और 16 km/hr की चाल से साइकिल चलाई। वे पहली बार कितने समय बाद फिर मिलेंगी?",
+          "options": {
+            "A": "2 m 20 sec",
+            "B": "3 m 20 sec",
+            "C": "2 m 50 sec",
+            "D": "3 m 40 sec"
+          },
+          "handwritten_solution": "2200 / (36 * 5/18) = 220 sec = 3 m 40 sec"
+        }
+      ],
+      "formulas_and_notes": [
+        "sec theta - tan theta = m => sec theta + tan theta = 1/m",
+        "a sin x + b cos x = m, a cos x - b sin x = k => a^2 + b^2 = m^2 + k^2",
+        "Pythagorean triplets: (m^2+1, m^2-1, 2m) and (m^2+n^2, m^2-n^2, 2mn)",
+        "Similarity ratio of sides = medians = angle bisectors = perimeters = sqrt(area ratio)"
+      ],
+      "diagrams": []
+    },
+    {
+      "page": 6,
+      "source": 30,
+      "questions": [
+        {
+          "number": "Q16",
+          "exam": "SSC CGL MAINS 2024",
+          "question_en": "If x = 8 + sqrt(5) and y = 8 - sqrt(5), then the value of x^2 + y^2 is:",
+          "question_hi": "यदि x = 8 + sqrt(5) और y = 8 - sqrt(5) तो x^2 + y^2 का मान क्या है।",
+          "options": {
+            "A": "138",
+            "B": "143",
+            "C": "140",
+            "D": "124"
+          },
+          "handwritten_solution": "x+y=16, xy=59 => (x+y)^2 - 2xy = 256 - 118 = 138"
+        },
+        {
+          "number": "Q17",
+          "exam": "SSC CGL MAINS 2024",
+          "question_en": "Vessel A contains milk and water in the ratio 4:5. Vessel B contains milk and water in the ratio 2:1. If x litres of mixture of A is mixed with y litres of mixture of B, then the ratio of milk to water in the mixture becomes 8:5. Find the ratio x : y.",
+          "question_hi": "बर्तन A में दूध और पानी का अनुपात 4:5 है। बर्तन B में दूध और पानी का अनुपात 2:1 है। यदि बर्तन A के मिश्रण के x लीटर को बर्तन B के मिश्रण के y लीटर के साथ मिलाया जाता है, तो मिश्रण में दूध और पानी का अनुपात 8:5 हो जाता है। अनुपात x : y ज्ञात कीजिए।",
+          "options": {
+            "A": "3:10",
+            "B": "5:6",
+            "C": "2:5",
+            "D": "3:4"
+          },
+          "handwritten_solution": "Alligation yields 6:20 = 3:10"
+        },
+        {
+          "number": "Q18",
+          "exam": "SSC CGL MAINS 2021",
+          "question_en": "The height of a right circular cone is 63 cm and the area of its curved surface is five times the area of its base. What is the volume (in cm^3) of the cone? (Use pi = 22/7)",
+          "question_hi": "एक लंबवृत्तीय शंकु की ऊंचाई 63 cm है और इसके वक्र पृष्ठ का क्षेत्रफल, इसके आधार के क्षेत्रफल का पाँच गुना है। शंकु का आयतन (cm^3 में) कितना होगा?",
+          "options": {
+            "A": "12589.10",
+            "B": "13540.25",
+            "C": "11234.65",
+            "D": "10914.75"
+          },
+          "handwritten_solution": "pi*r*l = 5*pi*r^2 => l=5r; 24r^2 = 63^2 => V = 10914.75"
+        }
+      ],
+      "formulas_and_notes": [
+        "Circular race: opp. direction meet = d/(S1+S2), same direction = d/(S1-S2); distinct meeting points for ratio a:b -> same |a-b|, opposite a+b"
+      ],
+      "diagrams": []
+    },
+    {
+      "page": 7,
+      "source": 31,
+      "questions": [
+        {
+          "number": "Q19",
+          "exam": "SSC CGL MAINS 2024",
+          "question_en": "(∛6859 / ∜1296) × (3/57) × 42 = ?",
+          "options": {
+            "A": "7",
+            "B": "16",
+            "C": "-3",
+            "D": "17"
+          },
+          "handwritten_solution": "19^3 = 6859, 6^4 = 1296; (19/6)×(3/57)×42 = 7",
+          "question_hi": "(∛6859 / ∜1296) × (3/57) × 42 = ?"
+        },
+        {
+          "number": "Q20",
+          "exam": "SSC CGL MAINS 2024",
+          "question_en": "In a triangle HJK, HJ = HK. G is a point on HJ such that HG = GK = JK. What is the degree measure of two-thirds of (angle HGK + angle GKJ)?",
+          "question_hi": "एक त्रिभुज HJK में, HJ = HK है। HJ पर G एक बिंदु इस प्रकार है कि HG = GK = JK। (∠HGK + ∠GKJ) के दो तिहाई का अंश कितने डिग्री है।",
+          "options": {
+            "A": "96°",
+            "B": "136°",
+            "C": "84°",
+            "D": "90°"
+          },
+          "handwritten_solution": "x = 2y; 2x + y = 180° => 5y = 180° => y = 36°, x = 72°; HGK = 108°, GKJ = 36°; 2/3 * 144° = 96°"
+        }
+      ],
+      "formulas_and_notes": [
+        "Cutting of cone: r/R = h/H = l/L; CSA ratio = (r/R)^2; Volume ratio = (r/R)^3",
+        "4 equal parallel cuts: CSA parts = 1:3:5:7; Volume parts = 1:7:19:37",
+        "Squares 1^2 to 30^2 and Cubes 1^3 to 20^3 listed"
+      ],
+      "diagrams": [
+        {
+          "question_ref": "Q20",
+          "description": "Isosceles triangle HJK with G on HJ, HG = GK = JK, angle H = y, angle HKG = y, angle HGK = 108°, angle GKJ = 36° (x=72°, y=36°).",
+          "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 280 280' width='280' height='280'><polygon points='155,25 45,235 255,235' stroke='#C2185B' stroke-width='2.5' fill='none'/><line x1='102' y1='126' x2='255' y2='235' stroke='#1A237E' stroke-width='2.2'/><text x='150' y='18' font-family='sans-serif' font-size='14' fill='#222'>H</text><text x='28' y='242' font-family='sans-serif' font-size='14' fill='#222'>J</text><text x='262' y='242' font-family='sans-serif' font-size='14' fill='#222'>K</text><text x='82' y='124' font-family='sans-serif' font-size='14' fill='#222'>G</text><text x='145' y='62' font-family='sans-serif' font-size='13' fill='#C2185B'>y</text><text x='62' y='225' font-family='sans-serif' font-size='13' fill='#C2185B'>x</text><text x='108' y='152' font-family='sans-serif' font-size='13' fill='#C2185B'>x</text><text x='115' y='122' font-family='sans-serif' font-size='13' fill='#222'>108°</text><text x='215' y='204' font-family='sans-serif' font-size='13' fill='#C2185B'>y</text><text x='178' y='228' font-family='sans-serif' font-size='13' fill='#222'>36° (x)</text><text x='28' y='52' font-family='sans-serif' font-size='14' fill='#1A237E'>x = 2y</text></svg>"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "source": 32,
+      "questions": [
+        {
+          "number": "Q21",
+          "exam": "SSC CGL MAINS 2024",
+          "question_en": "In a circle centered at O, a diameter AB is extended to a point C outside the circle. CD is a tangent at point D on the circle. If CD = 7*sqrt(3) cm and angle DBC = 120°, then find the length of the diameter of the circle.",
+          "question_hi": "केंद्र O वाले एक वृत्त में, व्यास AB को वृत्त के बाहर बिंदु C तक बढ़ाया गया है। वृत्त के बिंदु D पर CD एक स्पर्शरेखा है। यदि CD = 7*sqrt(3) cm और ∠DBC = 120°, तो वृत्त के व्यास की लंबाई ज्ञात कीजिए।",
+          "options": {
+            "A": "16 cm",
+            "B": "14 cm",
+            "C": "18 cm",
+            "D": "20 cm"
+          },
+          "handwritten_solution": "CD^2 = CB * CA => 3r^2 = 7*7*3 => r = 7 => d = 14 cm"
+        },
+        {
+          "number": "Q22",
+          "exam": "SSC CGL MAINS 2024",
+          "question_en": "Murlidhar, the owner of a grocery store, offers a discount scheme 'buy 5 water bottles, get 1 free' to his customers. What is the effective percentage discount offered by Murlidhar? (Correct to two decimal places.)",
+          "question_hi": "एक किराना दुकान का मालिक, मुरलीधर अपने ग्राहकों को एक छूट स्कीम '5 पानी की बोतलें खरीदें और 1 बोतल मुफ्त पाएं' प्रदान करता है। मुरलीधर द्वारा दी गई प्रभावी प्रतिशत छूट कितनी है?",
+          "options": {
+            "A": "13.67%",
+            "B": "20.00%",
+            "C": "13.33%",
+            "D": "16.67%"
+          },
+          "handwritten_solution": "1/6 = 16.67%"
+        }
+      ],
+      "formulas_and_notes": [
+        "Secant-secant theorem: AB * AC = AD * AE",
+        "Tangent-secant theorem: AB^2 = AC * AD",
+        "Intersecting chords: AE * EB = EC * ED",
+        "If sum of two successive discounts is same, more gap = more discount (best for customer)"
+      ],
+      "diagrams": [
+        {
+          "question_ref": "Q21",
+          "description": "Circle with center O, diameter AB extended to C, tangent CD = 7√3 at D, angle DBC = 120°, angle BCD = 30°, angle BDC = 30°.",
+          "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 360 220' width='360' height='220'><circle cx='120' cy='95' r='68' stroke='#2E7D32' stroke-width='2' fill='none'/><line x1='52' y1='95' x2='300' y2='95' stroke='#2E7D32' stroke-width='2'/><line x1='120' y1='95' x2='142' y2='160' stroke='#C2185B' stroke-width='2'/><line x1='188' y1='95' x2='142' y2='160' stroke='#2E7D32' stroke-width='2'/><line x1='60' y1='202' x2='320' y2='70' stroke='#2E7D32' stroke-width='2'/><text x='36' y='98' font-family='sans-serif' font-size='13' fill='#1A237E'>A</text><text x='110' y='88' font-family='sans-serif' font-size='13' fill='#1A237E'>O</text><text x='192' y='88' font-family='sans-serif' font-size='13' fill='#1A237E'>B</text><text x='304' y='98' font-family='sans-serif' font-size='13' fill='#1A237E'>C</text><text x='140' y='178' font-family='sans-serif' font-size='13' fill='#1A237E'>D</text><text x='204' y='52' font-family='sans-serif' font-size='12' fill='#C2185B'>120°</text><text x='164' y='140' font-family='sans-serif' font-size='12' fill='#C2185B'>30°</text><text x='272' y='118' font-family='sans-serif' font-size='12' fill='#C2185B'>30°</text><text x='205' y='148' font-family='sans-serif' font-size='13' fill='#222'>7√3</text><text x='150' y='88' font-family='sans-serif' font-size='12' fill='#C2185B'>r</text><text x='232' y='88' font-family='sans-serif' font-size='12' fill='#C2185B'>r</text></svg>"
+        },
+        {
+          "question_ref": "Secant Theorem",
+          "description": "Two secants from external point A intersecting circle at B, C and D, E: AB * AC = AD * AE.",
+          "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 280 180' width='280' height='180'><circle cx='160' cy='90' r='64' stroke='#C62828' stroke-width='2' fill='none'/><line x1='20' y1='102' x2='265' y2='24' stroke='#2E7D32' stroke-width='1.8' stroke-dasharray='5,4'/><line x1='20' y1='78' x2='265' y2='156' stroke='#2E7D32' stroke-width='1.8' stroke-dasharray='5,4'/><text x='46' y='80' font-family='sans-serif' font-size='13' fill='#1A237E'>A</text><text x='86' y='72' font-family='sans-serif' font-size='13' fill='#1A237E'>B</text><text x='214' y='34' font-family='sans-serif' font-size='13' fill='#1A237E'>C</text><text x='86' y='124' font-family='sans-serif' font-size='13' fill='#1A237E'>D</text><text x='214' y='162' font-family='sans-serif' font-size='13' fill='#1A237E'>E</text></svg>"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "source": 33,
+      "questions": [
+        {
+          "number": "Q23",
+          "exam": "SSC CGL MAINS 2024",
+          "question_en": "In a circle with centre O, an arc ABC subtends an angle of 134° at the centre of the circle. The chord AB is produced to a point P. angle CBP is equal to:",
+          "question_hi": "O केंद्र वाले वृत्त में, चाप ABC केंद्र पर 134° का कोण अंतरित करती है। जीवा AB को बिंदु P तक बढ़ाया जाता है। ∠CBP का मान कितना होगा?",
+          "options": {
+            "A": "67°",
+            "B": "113°",
+            "C": "45°",
+            "D": "89°"
+          },
+          "handwritten_solution": "Inscribed angle = 134°/2 = 67°; exterior angle CBP = 67°"
+        },
+        {
+          "number": "Q24",
+          "exam": "SSC CGL MAINS 2024",
+          "question_en": "P and Q take part in a 400 m race. P runs at 12 km/hr. P gives Q a start of 20 m and still beats him by 13 seconds. The speed of Q is: (Round up to two decimal places.)",
+          "question_hi": "P और Q एक 400 m की दौड़ में भाग लेते हैं। P, 12 km/hr की चाल से दौड़ता है। P, Q को 20 m की बढ़त देता है और फिर भी उसे 13 सेकंड से हरा देता है। Q की चाल क्या है?",
+          "options": {
+            "A": "11.38 km/h",
+            "B": "10.29 km/h",
+            "C": "11.61 km/h",
+            "D": "10.87 km/h"
+          },
+          "handwritten_solution": "P time = 120 sec; Q runs 380m in 133 sec => (380/133)*(18/5) = 10.29 km/h"
+        },
+        {
+          "number": "Q25",
+          "exam": "SSC CGL MAINS 2024",
+          "question_en": "Two years ago, the population of a town was 9487500. Due to migration to big cities, it decreases every year at the rate of 8%. The present population of the town is:",
+          "question_hi": "दो वर्ष पूर्व, एक कस्बे की जनसंख्या 9487500 थी। बड़े शहरों में प्रवास के कारण यह प्रति वर्ष 8% की दर से घटती जाती है। कस्बे की वर्तमान जनसंख्या क्या होगी?",
+          "options": {
+            "A": "9060110",
+            "B": "7060320",
+            "C": "8070120",
+            "D": "8030220"
+          },
+          "handwritten_solution": "9487500 * (92/100)^2 = 8030220"
+        },
+        {
+          "number": "Q26",
+          "exam": "SSC CGL MAINS 2024",
+          "question_en": "The ratio of the ages of two friends is 4:3, which will become 6:5 after 4 years. What will be the sum of their ages (in years) 22 years from now?",
+          "question_hi": "दो मित्रों की आयु का अनुपात 4:3 है, जो 4 वर्ष बाद 6:5 हो जाएगा। अब से 22 वर्ष बाद उनकी आयु का योग (वर्षों में) कितना होगा?",
+          "handwritten_solution": "Continued on page 10"
+        }
+      ],
+      "diagrams": [
+        {
+          "question_ref": "Q23",
+          "description": "Circle with center O, central angle AOC = 134°, inscribed angle = 67°, chord AB extended to P with exterior angle CBP = 67°.",
+          "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 260 240' width='260' height='240'><circle cx='120' cy='115' r='82' stroke='#2E7D32' stroke-width='2' fill='none'/><polyline points='48,150 120,33 200,108' stroke='#2E7D32' stroke-width='2' fill='none'/><polyline points='48,150 120,102 200,108' stroke='#2E7D32' stroke-width='2' fill='none'/><polyline points='48,150 148,190 236,216' stroke='#C2185B' stroke-width='2' fill='none'/><line x1='148' y1='190' x2='200' y2='108' stroke='#C2185B' stroke-width='2'/><text x='108' y='62' font-family='sans-serif' font-size='13' fill='#1A237E'>67°</text><text x='106' y='124' font-family='sans-serif' font-size='13' fill='#1A237E'>134°</text><text x='32' y='156' font-family='sans-serif' font-size='13' fill='#1A237E'>A</text><text x='204' y='110' font-family='sans-serif' font-size='13' fill='#1A237E'>C</text><text x='144' y='210' font-family='sans-serif' font-size='13' fill='#1A237E'>B</text><text x='238' y='222' font-family='sans-serif' font-size='13' fill='#1A237E'>P</text><text x='180' y='182' font-family='sans-serif' font-size='13' fill='#1A237E'>→ 67°</text></svg>"
+        },
+        {
+          "question_ref": "Intersecting Circles Theorem",
+          "description": "Two intersecting circles with common tangent; angles alpha and beta satisfy alpha + beta = 180°.",
+          "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 280 200' width='280' height='200'><circle cx='95' cy='92' r='50' stroke='#2E7D32' stroke-width='2' fill='none'/><circle cx='180' cy='92' r='68' stroke='#2E7D32' stroke-width='2' fill='none'/><line x1='15' y1='132' x2='255' y2='176' stroke='#2E7D32' stroke-width='2'/><polygon points='124,48 70,142 128,136 176,162' stroke='#E91E63' stroke-width='1.8' fill='none'/><text x='118' y='74' font-family='sans-serif' font-size='14' fill='#D84315'>α</text><text x='124' y='152' font-family='sans-serif' font-size='14' fill='#D84315'>β</text><text x='90' y='190' font-family='sans-serif' font-size='14' fill='#D84315'>α + β = 180°</text></svg>"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "source": 34,
+      "questions": [
+        {
+          "number": "Q26 (cont.)",
+          "exam": "SSC CGL MAINS 2024",
+          "options": {
+            "A": "56",
+            "B": "58",
+            "C": "52",
+            "D": "50"
+          },
+          "handwritten_solution": "Ages = 8 and 6 => sum now = 14 => after 22 years: 14 + 44 = 58"
+        },
+        {
+          "number": "Q27",
+          "exam": "SSC CGL MAINS 2024",
+          "question_en": "A man sells a mobile phone for 680 and loses something. If he had sold it for 1070, his gain would have been double the former loss. The cost price (in ₹) of the mobile phone is:",
+          "question_hi": "एक आदमी ₹680 में एक मोबाइल फोन बेचता है और कुछ हानि उठाता है। यदि उसने इसे ₹1070 में बेचा होता, तो उसका लाभ, पूर्व हानि का दोगुना होता। मोबाइल फोन का क्रय मूल्य (₹ में) ज्ञात कीजिए।",
+          "options": {
+            "A": "820",
+            "B": "800",
+            "C": "830",
+            "D": "810"
+          },
+          "handwritten_solution": "3x = 390 => x = 130 => CP = 680 + 130 = 810"
+        },
+        {
+          "number": "Q28",
+          "exam": "SSC CGL MAINS 2024",
+          "question_en": "Akshay places three identical rings of diameter 21 cm in such a manner that each one touches the other two rings. He observes that there is a space enclosed by the circles. What is the area (in cm^2) of this portion? (Take pi = 22/7, sqrt(3) = 1.732)",
+          "question_hi": "अक्षय 21cm व्यास वाली तीन समान वृत्ताकार अंगूठियों को इस प्रकार रखता है कि प्रत्येक अंगूठी अन्य दोनों अंगूठियों को स्पर्श करती है। वह देखता है कि वृत्तों के बीच एक स्थान घिरा हुआ है। इस स्थान का क्षेत्रफल कितना है?",
+          "options": {
+            "A": "18.25",
+            "B": "24.12",
+            "C": "17.70",
+            "D": "20.65"
+          },
+          "handwritten_solution": "(sqrt(3)/4)*21^2 - (1/2)*(22/7)*(21/2)^2 = 110.25 * (1.732 - 1.57) ≈ 17.86 (closest 17.70)"
+        }
+      ],
+      "formulas_and_notes": [
+        "Extra practice examples on profit/loss noted below Q27 (₹60 difference for 10% loss vs 5% gain => CP=400; ₹2200 profit = ₹1800 loss => CP=2000; ₹1498 gain 25% more than ₹1300 loss => CP=1388)"
+      ],
+      "diagrams": [
+        {
+          "question_ref": "Q28",
+          "description": "Three mutually tangent identical circles with their centers forming an equilateral triangle (angles 60°).",
+          "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 260 240' width='260' height='240'><circle cx='80' cy='80' r='50' stroke='#2E7D32' stroke-width='2' fill='none'/><circle cx='180' cy='80' r='50' stroke='#2E7D32' stroke-width='2' fill='none'/><circle cx='130' cy='166' r='50' stroke='#2E7D32' stroke-width='2' fill='none'/><polygon points='80,80 180,80 130,166' stroke='#2E7D32' stroke-width='2' fill='none'/><text x='98' y='100' font-family='sans-serif' font-size='13' fill='#1A237E'>60°</text></svg>"
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "source": 35,
+      "questions": [
+        {
+          "number": "Q29",
+          "exam": "SSC CGL MAINS 2024",
+          "question_en": "If A and B are two events such that P(A U B) = 3/4, P(A ^ B) = 1/4 and P(B) = 1/2, then the events A and B are:",
+          "question_hi": "यदि A और B दो घटनाएँ इस प्रकार हैं कि P(A U B) = 3/4, P(A ^ B) = 1/4 और P(B) = 1/2, तो घटनाएँ A और B -------- हैं।",
+          "options": {
+            "A": "Not Mutually Exclusive",
+            "B": "Mutually Exclusive",
+            "C": "Independent",
+            "D": "Dependent"
+          },
+          "handwritten_solution": "P(A) = 1/2; P(A)*P(B) = 1/4 = P(A^B) => Independent"
+        },
+        {
+          "number": "Q30",
+          "exam": "SSC CGL MAINS 2024",
+          "question_en": "Find the simple interest (in ₹) on 2000 at 6.5% per annum rate of interest for the period from 13 February 2023 to 27 April 2023.",
+          "question_hi": "13 फरवरी 2023 से 27 अप्रैल 2023 तक की अवधि के लिए ₹2000 पर 6.5% वार्षिक ब्याज दर से साधारण ब्याज (₹ में) ज्ञात कीजिए।",
+          "options": {
+            "A": "27",
+            "B": "25",
+            "C": "26",
+            "D": "24"
+          },
+          "handwritten_solution": "SI = (2000 * 6.5 * 73) / (100 * 365) = 26"
+        },
+        {
+          "number": "Q31",
+          "exam": "SSC CGL MAINS 2024",
+          "question_en": "ABCD is a quadrilateral in which diagonal BD = 70 cm, AL perpendicular BD and CM perpendicular BD such that AL = 18 cm and CM = 20 cm. Find the area (in cm^2) of the quadrilateral ABCD.",
+          "question_hi": "ABCD एक चतुर्भुज है, जिसमें विकर्ण BD = 70 cm, AL ⊥ BD और CM ⊥ BD इस प्रकार हैं कि AL = 18 cm और CM = 20 cm है। चतुर्भुज ABCD का क्षेत्रफल ज्ञात कीजिए।",
+          "options": {
+            "A": "1310",
+            "B": "1300",
+            "C": "1330",
+            "D": "1320"
+          },
+          "handwritten_solution": "Area = (1/2) * d * (h1 + h2) = (1/2) * 70 * 38 = 1330"
+        }
+      ],
+      "formulas_and_notes": [
+        "Area of segment = area of sector - area of triangle = (theta/360)*pi*r^2 - (1/2)*r^2*sin(theta)",
+        "Rubber band length around identical circles: 2*pi*r + n*d (for 3 circles: 2*pi*r + 3d)"
+      ],
+      "diagrams": [
+        {
+          "question_ref": "Segment Concept",
+          "description": "Circle illustrating a sector split into a central triangle (sides r, r, angle theta) and a shaded segment.",
+          "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 240' width='240' height='240'><circle cx='120' cy='120' r='90' stroke='#111' stroke-width='2' fill='#B39DDB'/><path d='M 44 166 A 90 90 0 0 0 196 166 Z' fill='#F06292' stroke='#111' stroke-width='2'/><polygon points='120,120 44,166 196,166' fill='#FFF176' stroke='#111' stroke-width='2'/><text x='114' y='146' font-family='sans-serif' font-size='15' font-weight='bold' fill='#111'>θ</text><text x='74' y='140' font-family='sans-serif' font-size='14' fill='#111'>r</text><text x='160' y='140' font-family='sans-serif' font-size='14' fill='#111'>r</text><text x='100' y='198' font-family='sans-serif' font-size='13' fill='#111'>segment</text></svg>"
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "source": 36,
+      "questions": [
+        {
+          "number": "Q32",
+          "exam": "SSC CGL MAINS 2024",
+          "question_en": "If cos 27° = q/p, then find the value of cosec 27° - cos 63°.",
+          "question_hi": "यदि cos 27° = q/p है, तो cosec 27° - cos 63° का मान ज्ञात कीजिए।",
+          "options": {
+            "A": "q^2 / (p * sqrt(p^2 - q^2))",
+            "B": "p^2 / (q * sqrt(q^2 - p^2))",
+            "C": "q / (p * sqrt(q^2 - p^2))",
+            "D": "p / (p * sqrt(q^2 - p^2))"
+          },
+          "handwritten_solution": "p/sqrt(p^2-q^2) - sqrt(p^2-q^2)/p = q^2 / (p * sqrt(p^2-q^2))"
+        },
+        {
+          "number": "Q33",
+          "exam": "SSC CGL MAINS 2024",
+          "question_en": "The present ages of Sweeta and Suman are in the ratio 4:5. Six years ago, the ratio of their ages was 2:3. What is the present age of Sweeta?",
+          "question_hi": "स्वीटा और सुमन की वर्तमान आयु 4:5 के अनुपात में है। छह वर्ष पहले, उनकी आयु का अनुपात 2:3 था। स्वीटा की वर्तमान आयु क्या है।",
+          "options": {
+            "A": "16 years",
+            "B": "12 years",
+            "C": "8 years",
+            "D": "20 years"
+          },
+          "handwritten_solution": "2 units = 6 yrs => 1 unit = 3 yrs => Sweeta = 4*3 = 12 years"
+        },
+        {
+          "number": "Q34",
+          "exam": "SSC CGL MAINS 2024",
+          "question_en": "If the diameter of the base of a cone is 56 cm and its curved surface area is 3080 cm^2, then what will be its volume (in cm^3)? (Use pi = 22/7)",
+          "question_hi": "यदि किसी शंकु के आधार का व्यास 56 cm है और इसका वक्र पृष्ठीय क्षेत्रफल 3080 cm^2 है, तो इसका आयतन (cm^3 में) कितना होगा?",
+          "options": {
+            "A": "17248",
+            "B": "15391",
+            "C": "14670",
+            "D": "12250"
+          },
+          "handwritten_solution": "r = 28; 3080 = (22/7)*28*l => l = 35; h = 21; V = (1/3)*(22/7)*28*28*21 = 17248"
+        }
+      ],
+      "formulas_and_notes": [
+        "Complementary angles: sin theta = cos(90°-theta), tan theta = cot(90°-theta), sec theta = cosec(90°-theta)",
+        "If sinA = cosB or tanA = cotB or cosecA = secB then A + B = 90°",
+        "Frustum: CSA = pi*(R+r)*l; TSA = pi*(R+r)*l + pi*(r^2+R^2); Volume = (1/3)*pi*(R^2+r^2+Rr)*h; l = sqrt((R-r)^2 + h^2)"
+      ],
+      "diagrams": []
+    }
+  ]
+}

@@ -2,7 +2,6 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type {
-  DocumentMeta,
   Language,
   OptionKey,
   PublicQuestion,
@@ -94,37 +93,20 @@ function shuffleArray<T>(items: T[]): T[] {
 }
 
 interface PracticeAppProps {
-  initialQuizzes: {
-    practise01: QuizResponse;
-    practise02: QuizResponse;
-  };
-  combinedMeta: DocumentMeta;
+  initialQuizzes: Record<QuizSetId, QuizResponse>;
 }
 
-export function PracticeApp({ initialQuizzes, combinedMeta }: PracticeAppProps) {
-  const quizzes = useMemo<Record<QuizSetId, QuizResponse>>(
-    () => ({
-      practise01: initialQuizzes.practise01,
-      practise02: initialQuizzes.practise02,
-      combined: {
-        setId: "combined",
-        meta: combinedMeta,
-        questions: [
-          ...initialQuizzes.practise01.questions.map((q) => ({
-            ...q,
-            number: `P1-${q.number}`,
-          })),
-          ...initialQuizzes.practise02.questions.map((q) => ({
-            ...q,
-            number: `P2-${q.number}`,
-          })),
-        ],
-      },
-    }),
-    [initialQuizzes, combinedMeta]
-  );
+function defaultTimerMinutes(totalQuestions: number): number {
+  if (totalQuestions <= 20) return 30;
+  if (totalQuestions <= 40) return 45;
+  if (totalQuestions <= 80) return 90;
+  return 150;
+}
 
-  const [activeSetId, setActiveSetId] = useState<QuizSetId>("practise01");
+export function PracticeApp({ initialQuizzes }: PracticeAppProps) {
+  const quizzes = initialQuizzes;
+
+  const [activeSetId, setActiveSetId] = useState<QuizSetId>("practise05");
   const meta = quizzes[activeSetId].meta;
   const allQuestions = quizzes[activeSetId].questions;
 
@@ -132,10 +114,10 @@ export function PracticeApp({ initialQuizzes, combinedMeta }: PracticeAppProps) 
   const [config, setConfig] = useState<TestConfig>(() => ({
     language: "both",
     setMode: "all",
-    selectedTopics: initialQuizzes.practise01.meta.topics.map((t) => t.name),
+    selectedTopics: initialQuizzes.practise05.meta.topics.map((t) => t.name),
     markingScheme: "ssc",
     timedMode: false,
-    timerMinutes: 60,
+    timerMinutes: defaultTimerMinutes(initialQuizzes.practise05.meta.totalQuestions),
     shuffle: false,
   }));
 
@@ -420,7 +402,7 @@ export function PracticeApp({ initialQuizzes, combinedMeta }: PracticeAppProps) 
         setMode: "all",
         selectedTopics: nextMeta.topics.map((t) => t.name),
         language: !nextMeta.hasHindi ? "en" : prev.language,
-        timerMinutes: nextMeta.totalQuestions <= 20 ? 30 : 60,
+        timerMinutes: defaultTimerMinutes(nextMeta.totalQuestions),
       }));
     },
     [activeSetId, quizzes]
